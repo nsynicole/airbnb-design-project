@@ -1,0 +1,147 @@
+/* Button — semantic/layout tokens only. No primitives (G1). */
+.ds-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--spacing) * 2);
+  padding: calc(var(--spacing) * 2) calc(var(--spacing) * 4);
+  border: var(--border-width-thin) solid transparent;
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-normal);
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    background var(--duration-fast) var(--ease-standard),
+    border-color var(--duration-fast) var(--ease-standard),
+    color var(--duration-fast) var(--ease-standard);
+}
+
+/* Sizes — Airbnb: 16pt for default, 13pt for small */
+.ds-button--l {
+  min-height: calc(var(--spacing) * 12);
+  font-size: var(--text-body-1);
+  font-weight: 590;
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 6);
+}
+
+.ds-button--m {
+  min-height: calc(var(--spacing) * 10);
+  font-size: var(--text-body-1);
+  font-weight: 590;
+}
+
+.ds-button--s {
+  min-height: calc(var(--spacing) * 8);
+  font-size: var(--text-body-2);
+  font-weight: 590;
+}
+
+/* Full width */
+.ds-button--full-width {
+  width: 100%;
+}
+
+/* Primary — Airbnb Rausch */
+.ds-button--primary {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.ds-button--primary:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+
+.ds-button--primary:active:not(:disabled) {
+  background: var(--color-primary-active);
+}
+
+/* Secondary — outlined */
+.ds-button--secondary {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.ds-button--secondary:hover:not(:disabled) {
+  background: var(--color-surface-raised);
+}
+
+.ds-button--secondary:active:not(:disabled) {
+  background: var(--color-neutral-02);
+}
+
+/* Tertiary — ghost */
+.ds-button--tertiary {
+  background: transparent;
+  color: var(--color-text);
+}
+
+.ds-button--tertiary:hover:not(:disabled) {
+  background: var(--color-surface-raised);
+}
+
+.ds-button--tertiary:active:not(:disabled) {
+  background: var(--color-neutral-02);
+}
+
+/* Link — underlined text */
+.ds-button--link {
+  background: transparent;
+  color: var(--color-info);
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  text-decoration: underline;
+  font-size: calc(var(--spacing) * 3);
+  font-weight: 590;
+  min-height: auto;
+}
+
+.ds-button--link:hover:not(:disabled) {
+  color: var(--color-primary-hover);
+}
+
+.ds-button--link:active:not(:disabled) {
+  color: var(--color-primary-active);
+}
+
+/* Focus ring */
+.ds-button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Disabled */
+.ds-button:disabled,
+.ds-button[aria-disabled="true"] {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+.ds-button--primary:disabled,
+.ds-button--secondary:disabled,
+.ds-button--tertiary:disabled {
+  background: var(--color-neutral-02);
+  border-color: transparent;
+}
+
+.ds-button--link:disabled {
+  color: var(--color-text-disabled);
+  text-decoration: none;
+}
+
+/* Loading state */
+.ds-button--loading {
+  cursor: wait;
+}
+
+.ds-button__spinner {
+  animation: ds-button-spin 0.8s linear infinite;
+}
+
+@keyframes ds-button-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
