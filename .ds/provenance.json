@@ -1,7 +1,7 @@
 {
   "level": "L2a",
-  "sourceHash": "119d4ef8368e935b",
-  "generatedAt": "2026-11-19T04:43:49.811Z",
+  "sourceHash": "efbafbb1f8d43538",
+  "generatedAt": "2026-12-07T08:39:50.047Z",
   "ownership": {
     "tokenValue": "figma",
     "tokenName": "figma",
@@ -140,6 +140,138 @@
       "layer": "layout",
       "confidence": 0.5,
       "reason": "텍스트 스타일 \"Body Copy/18pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-body-copy-16pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Body Copy/16pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-body-copy-16pt-regular",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Body Copy/16pt Regular\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-body-copy-14pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Body Copy/14pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-body-copy-14pt-regular",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Body Copy/14pt Regular\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-header-22pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Header/22pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-body-copy-12pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Body Copy/12pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-typography-body-copy-16pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Typography / Body Copy / 16pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-var",
+      "layer": "layout",
+      "confidence": 0,
+      "reason": "텍스트 스타일 \"var(--sds-typography-weight-medium)\" 의 글자 크기를 읽지 못해 글자 체계에 넣지 않았습니다."
+    },
+    {
+      "name": "type-var",
+      "layer": "layout",
+      "confidence": 0,
+      "reason": "텍스트 스타일 \"var(--sds-typography-body-size-small)\" 의 글자 크기를 읽지 못해 글자 체계에 넣지 않았습니다."
+    },
+    {
+      "name": "type-var",
+      "layer": "layout",
+      "confidence": 0,
+      "reason": "텍스트 스타일 \"var(--sds-typography-subheading-font-weight)\" 의 글자 크기를 읽지 못해 글자 체계에 넣지 않았습니다."
+    },
+    {
+      "name": "type-var",
+      "layer": "layout",
+      "confidence": 0,
+      "reason": "텍스트 스타일 \"var(--sds-typography-weight-regular)\" 의 글자 크기를 읽지 못해 글자 체계에 넣지 않았습니다."
+    },
+    {
+      "name": "type-var",
+      "layer": "layout",
+      "confidence": 0,
+      "reason": "텍스트 스타일 \"var(--sds-typography-code-size-small)\" 의 글자 크기를 읽지 못해 글자 체계에 넣지 않았습니다."
+    },
+    {
+      "name": "type-typography-body-copy-13pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Typography / Body Copy / 13pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-typography-body-copy-13pt-regular",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Typography / Body Copy / 13pt Regular\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-typography-body-copy-14pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Typography / Body Copy / 14pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-typography-body-copy-12pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Typography / Body Copy / 12pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-typography-body-copy-14pt-regular",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Typography / Body Copy / 14pt Regular\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-typography-header-22pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Typography / Header / 22pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-typography-body-copy-16pt-regular",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Typography / Body Copy / 16pt Regular\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-typography-body-copy-18pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Typography / Body Copy / 18pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-typography-body-copy-16pt-regular-underlined",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Typography / Body Copy / 16pt Regular Underlined\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
+    },
+    {
+      "name": "type-typography-micro-text-10pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": "텍스트 스타일 \"Typography / Micro Text / 10pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.)."
     }
   ],
   "tokens": {
@@ -243,6 +375,121 @@
       "confidence": 1,
       "reason": "학생 Figma의 정확한 원시 색"
     },
+    "COLOR:colour-text-shade-02": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-neutral-neutral-06": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-background-shade-01": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-border-neutral-03": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-neutral-neutral-08": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-text-shade-02-30": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-text-primary": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-text-secondary": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-background-footer": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-background-footer-existing-neutral-15": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:fills-vibrant-use-plus-lighter-darker-quaternary": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:var-sds-color-icon-default-default": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-border-footer": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-background-page": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:fills-vibrant-use-plus-lighter-darker-tertiary": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-text-primary-existing-neutral-9": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-background-booking": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-background-neutral-01": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-background-highlights": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:grays-white": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-background-highlights-existing-neutral-15": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-neutral-neutral-04": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:colour-neutral-neutral-07": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
     "RADIUS:md": {
       "source": "declared",
       "confidence": 1,
@@ -259,6 +506,566 @@
       "reason": "기존/가져온 비색상 layout 값"
     },
     "BORDER_WIDTH:thin": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:navigation-gap-20": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:gallery-gap-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:gallery-gap-20": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:gallery-gap-48": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:gallery-gap-32": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:page-gap-57": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:page-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:navigation-gap-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:navigation-gap-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:navigation-padding-left-80": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:navigation-padding-top-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:navigation-padding-right-80": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:navigation-padding-bottom-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:navigation-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SHADOW:elevation-01": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:size-title-2": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:xxlarge-headline": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:small-subheadline": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:var-sds-size-space-400": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:footer-8": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-padding-top-11": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-padding-bottom-11": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-padding-left-18": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-padding-right-18": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:var-sds-size-space-100": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:var-sds-size-space-800": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:var-sds-size-space-200": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:var-sds-size-space-1200": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-padding-top-48": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-padding-bottom-48": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:footer-12": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-gap-20": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:var-sds-size-space-600": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-padding-bottom-80": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:navigation-gap-8": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:navigation-padding-right-8": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:navigation-8": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:gallery-12": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:gallery-gap-12": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:gallery-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:gallery-gap-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:booking-12": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-padding-top-1": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-gap-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-padding-left-4": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-padding-right-4": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-padding-bottom-4": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-gap-2": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-padding-bottom-3": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-gap-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:reviews-gap-2": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:reviews-gap-3": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:reviews-padding-bottom-3": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-padding-left-26": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-padding-top-22": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-padding-right-26": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-padding-bottom-22": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:reviews-padding-top-2": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:highlights-gap-4": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:highlights-gap-12": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:highlights-padding-left-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:highlights-padding-top-18": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:highlights-padding-right-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:highlights-padding-bottom-18": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:highlights-12": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:highlights-padding-top-2": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:highlights-gap-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:highlights-20": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:highlights-gap-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:accommodation-gap-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:accommodation-gap-20": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:accommodation-gap-8": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:accommodation-padding-left-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:accommodation-padding-top-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:accommodation-padding-right-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:accommodation-padding-bottom-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:accommodation-10": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:accommodation-gap-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-gap-20": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SHADOW:elevation-03": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-padding-right-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:booking-4": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-padding-top-8": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-padding-left-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-padding-top-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-padding-right-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-padding-bottom-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:booking-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:booking-gap-59": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:reviews-gap-50": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:reviews-padding-left-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:reviews-padding-top-50": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:reviews-padding-right-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:reviews-padding-bottom-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "RADIUS:reviews-12": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:reviews-padding-top-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:reviews-gap-16": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:reviews-gap-64": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-gap-24": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:page-gap-48": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:page-padding-left-80": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:page-padding-top-48": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:page-padding-right-80": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:page-padding-bottom-64": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-padding-left-80": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-padding-top-32": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-padding-right-80": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-padding-bottom-32": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-gap-12": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-gap-32": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-padding-top-40": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "SPACING_UNIT:footer-padding-bottom-40": {
       "source": "declared",
       "confidence": 1,
       "reason": "기존/가져온 비색상 layout 값"
@@ -397,6 +1204,346 @@
       "source": "declared",
       "confidence": 1,
       "reason": "Figma 텍스트 스타일 \"Body Copy/18pt Semibold\""
+    },
+    "FONT_SIZE:type-body-copy-16pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/16pt Semibold\""
+    },
+    "FONT_WEIGHT:type-body-copy-16pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/16pt Semibold\""
+    },
+    "FONT_FAMILY:type-body-copy-16pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/16pt Semibold\""
+    },
+    "LETTER_SPACING:type-body-copy-16pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/16pt Semibold\""
+    },
+    "FONT_SIZE:type-body-copy-16pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/16pt Regular\""
+    },
+    "FONT_WEIGHT:type-body-copy-16pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/16pt Regular\""
+    },
+    "FONT_FAMILY:type-body-copy-16pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/16pt Regular\""
+    },
+    "LETTER_SPACING:type-body-copy-16pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/16pt Regular\""
+    },
+    "FONT_SIZE:type-body-copy-14pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\""
+    },
+    "FONT_WEIGHT:type-body-copy-14pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\""
+    },
+    "FONT_FAMILY:type-body-copy-14pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\""
+    },
+    "LETTER_SPACING:type-body-copy-14pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\""
+    },
+    "FONT_SIZE:type-body-copy-14pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/14pt Regular\""
+    },
+    "FONT_WEIGHT:type-body-copy-14pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/14pt Regular\""
+    },
+    "FONT_FAMILY:type-body-copy-14pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/14pt Regular\""
+    },
+    "LETTER_SPACING:type-body-copy-14pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/14pt Regular\""
+    },
+    "FONT_SIZE:type-header-22pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Header/22pt Semibold\""
+    },
+    "FONT_WEIGHT:type-header-22pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Header/22pt Semibold\""
+    },
+    "FONT_FAMILY:type-header-22pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Header/22pt Semibold\""
+    },
+    "LETTER_SPACING:type-header-22pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Header/22pt Semibold\""
+    },
+    "FONT_SIZE:type-body-copy-12pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold\""
+    },
+    "FONT_WEIGHT:type-body-copy-12pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold\""
+    },
+    "FONT_FAMILY:type-body-copy-12pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold\""
+    },
+    "LETTER_SPACING:type-body-copy-12pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold\""
+    },
+    "FONT_SIZE:type-typography-body-copy-16pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 16pt Semibold\""
+    },
+    "FONT_WEIGHT:type-typography-body-copy-16pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 16pt Semibold\""
+    },
+    "FONT_FAMILY:type-typography-body-copy-16pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 16pt Semibold\""
+    },
+    "LETTER_SPACING:type-typography-body-copy-16pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 16pt Semibold\""
+    },
+    "FONT_SIZE:type-typography-body-copy-13pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 13pt Semibold\""
+    },
+    "FONT_WEIGHT:type-typography-body-copy-13pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 13pt Semibold\""
+    },
+    "FONT_FAMILY:type-typography-body-copy-13pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 13pt Semibold\""
+    },
+    "LETTER_SPACING:type-typography-body-copy-13pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 13pt Semibold\""
+    },
+    "FONT_SIZE:type-typography-body-copy-13pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 13pt Regular\""
+    },
+    "FONT_WEIGHT:type-typography-body-copy-13pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 13pt Regular\""
+    },
+    "FONT_FAMILY:type-typography-body-copy-13pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 13pt Regular\""
+    },
+    "LETTER_SPACING:type-typography-body-copy-13pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 13pt Regular\""
+    },
+    "FONT_SIZE:type-typography-body-copy-14pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 14pt Semibold\""
+    },
+    "FONT_WEIGHT:type-typography-body-copy-14pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 14pt Semibold\""
+    },
+    "FONT_FAMILY:type-typography-body-copy-14pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 14pt Semibold\""
+    },
+    "LETTER_SPACING:type-typography-body-copy-14pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 14pt Semibold\""
+    },
+    "FONT_SIZE:type-typography-body-copy-12pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 12pt Semibold\""
+    },
+    "FONT_WEIGHT:type-typography-body-copy-12pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 12pt Semibold\""
+    },
+    "FONT_FAMILY:type-typography-body-copy-12pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 12pt Semibold\""
+    },
+    "LETTER_SPACING:type-typography-body-copy-12pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 12pt Semibold\""
+    },
+    "FONT_SIZE:type-typography-body-copy-14pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 14pt Regular\""
+    },
+    "FONT_WEIGHT:type-typography-body-copy-14pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 14pt Regular\""
+    },
+    "FONT_FAMILY:type-typography-body-copy-14pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 14pt Regular\""
+    },
+    "LETTER_SPACING:type-typography-body-copy-14pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 14pt Regular\""
+    },
+    "FONT_SIZE:type-typography-header-22pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Header / 22pt Semibold\""
+    },
+    "FONT_WEIGHT:type-typography-header-22pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Header / 22pt Semibold\""
+    },
+    "FONT_FAMILY:type-typography-header-22pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Header / 22pt Semibold\""
+    },
+    "LETTER_SPACING:type-typography-header-22pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Header / 22pt Semibold\""
+    },
+    "FONT_SIZE:type-typography-body-copy-16pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 16pt Regular\""
+    },
+    "FONT_WEIGHT:type-typography-body-copy-16pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 16pt Regular\""
+    },
+    "FONT_FAMILY:type-typography-body-copy-16pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 16pt Regular\""
+    },
+    "LETTER_SPACING:type-typography-body-copy-16pt-regular": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 16pt Regular\""
+    },
+    "FONT_SIZE:type-typography-body-copy-18pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 18pt Semibold\""
+    },
+    "FONT_WEIGHT:type-typography-body-copy-18pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 18pt Semibold\""
+    },
+    "FONT_FAMILY:type-typography-body-copy-18pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 18pt Semibold\""
+    },
+    "LETTER_SPACING:type-typography-body-copy-18pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 18pt Semibold\""
+    },
+    "FONT_SIZE:type-typography-body-copy-16pt-regular-underlined": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 16pt Regular Underlined\""
+    },
+    "FONT_WEIGHT:type-typography-body-copy-16pt-regular-underlined": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 16pt Regular Underlined\""
+    },
+    "FONT_FAMILY:type-typography-body-copy-16pt-regular-underlined": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 16pt Regular Underlined\""
+    },
+    "LETTER_SPACING:type-typography-body-copy-16pt-regular-underlined": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Body Copy / 16pt Regular Underlined\""
+    },
+    "FONT_SIZE:type-typography-micro-text-10pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Micro Text / 10pt Semibold\""
+    },
+    "FONT_WEIGHT:type-typography-micro-text-10pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Micro Text / 10pt Semibold\""
+    },
+    "FONT_FAMILY:type-typography-micro-text-10pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Micro Text / 10pt Semibold\""
+    },
+    "LETTER_SPACING:type-typography-micro-text-10pt-semibold": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "Figma 텍스트 스타일 \"Typography / Micro Text / 10pt Semibold\""
     },
     "COLOR:bg": {
       "source": "human",

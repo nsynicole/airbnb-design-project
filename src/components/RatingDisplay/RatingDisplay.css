@@ -1,0 +1,39 @@
+.ds-ratingdisplay {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 1);
+  font-family: var(--font-sans);
+  color: var(--color-text);
+}
+
+.ds-ratingdisplay__value {
+  font-weight: 590;
+  white-space: nowrap;
+}
+
+.ds-ratingdisplay__stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.ds-ratingdisplay__star {
+  display: inline-flex;
+  color: var(--color-text-secondary);
+}
+
+.ds-ratingdisplay__star--full {
+  color: var(--color-text);
+}
+
+.ds-ratingdisplay--sm .ds-ratingdisplay__value {
+  font-size: var(--text-body-2);
+}
+
+.ds-ratingdisplay--md .ds-ratingdisplay__value {
+  font-size: var(--text-body-1);
+}
+
+.ds-ratingdisplay--lg .ds-ratingdisplay__value {
+  font-size: var(--text-title);
+}

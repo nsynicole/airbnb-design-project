@@ -1,0 +1,102 @@
+.ds-accountmenu {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 4);
+  flex-shrink: 0;
+}
+
+.ds-accountmenu__host {
+  font-size: var(--text-body-2);
+  font-weight: 590;
+  color: var(--color-text);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.ds-accountmenu__globe {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+.ds-accountmenu__globe-icon {
+  position: relative;
+  width: 16px;
+  height: 16px;
+}
+
+.ds-accountmenu__globe-outline {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 16px;
+  height: 16px;
+}
+
+.ds-accountmenu__globe-meridian {
+  position: absolute;
+  top: 0;
+  left: 5px;
+  width: 6px;
+  height: 16px;
+}
+
+.ds-accountmenu__globe-equator {
+  position: absolute;
+  top: 9px;
+  left: 0;
+  width: 16px;
+  height: 0;
+}
+
+.ds-accountmenu__btn {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 2.5);
+  height: 38px;
+  padding: 0 calc(var(--spacing) * 3) 0 calc(var(--spacing) * 3);
+  border-radius: calc(var(--spacing) * 7.25);
+  border: 1px solid var(--color-neutral-02);
+  background: var(--color-surface);
+  cursor: pointer;
+}
+
+.ds-accountmenu__menu-icon {
+  width: 14px;
+  height: 8px;
+}
+
+.ds-accountmenu__avatar {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+}
+
+.ds-accountmenu__avatar-bg {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+.ds-accountmenu__avatar-person {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 22px;
+  height: 22px;
+}
+
+.ds-accountmenu__notification {
+  position: absolute;
+  top: -2px;
+  right: -3px;
+  width: 10px;
+  height: 10px;
+}

@@ -1,0 +1,21 @@
+.ds-searchbar {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 2);
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: calc(var(--spacing) * 2);
+  box-shadow: var(--shadow-md);
+  max-width: calc(var(--spacing) * 200);
+  width: 100%;
+}
+
+.ds-searchbar__input {
+  flex: 1;
+  min-width: 0;
+}
+
+.ds-searchbar__button {
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}

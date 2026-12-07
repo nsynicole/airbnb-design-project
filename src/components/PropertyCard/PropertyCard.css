@@ -1,0 +1,145 @@
+.ds-propertycard {
+  width: calc(var(--spacing) * 75.5);
+  height: calc(var(--spacing) * 66.75);
+  border-radius: calc(var(--spacing) * 2.75);
+  box-shadow: 0px calc(var(--spacing) * 1.375) calc(var(--spacing) * 1.85) var(--color-overlay);
+  overflow: hidden;
+  background: var(--color-surface);
+  font-family: var(--font-sans);
+  position: relative;
+}
+
+.ds-propertycard__image {
+  width: 100%;
+  height: calc(var(--spacing) * 48.75);
+  background-color: var(--color-neutral-06);
+  border-radius: calc(var(--spacing) * 2.75) calc(var(--spacing) * 2.75) 0 0;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.ds-propertycard__close {
+  position: absolute;
+  top: calc(var(--spacing) * 3.75);
+  left: calc(var(--spacing) * 3.75);
+  width: calc(var(--spacing) * 5.5);
+  height: calc(var(--spacing) * 5.5);
+  border-radius: 50%;
+  background: var(--color-surface);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  color: var(--color-text);
+}
+
+.ds-propertycard__heart {
+  position: absolute;
+  top: calc(var(--spacing) * 3.75);
+  right: calc(var(--spacing) * 3.75);
+  width: calc(var(--spacing) * 5.5);
+  height: calc(var(--spacing) * 5.5);
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  color: var(--color-text);
+}
+
+.ds-propertycard__dots {
+  position: absolute;
+  bottom: calc(var(--spacing) * 3);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: var(--spacing);
+  align-items: center;
+}
+
+.ds-propertycard__dot {
+  width: calc(var(--spacing) * 1.25);
+  height: calc(var(--spacing) * 1.25);
+  border-radius: 50%;
+  background: var(--color-surface);
+  opacity: 0.5;
+}
+
+.ds-propertycard__dot--active {
+  opacity: 1;
+}
+
+.ds-propertycard__info {
+  width: 100%;
+  height: calc(var(--spacing) * 18);
+  background: var(--color-surface);
+  border-radius: 0 0 calc(var(--spacing) * 2.75) calc(var(--spacing) * 2.75);
+  padding: calc(var(--spacing) * 2.5) calc(var(--spacing) * 3.75) calc(var(--spacing) * 3) calc(var(--spacing) * 3.75);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1.5);
+  box-sizing: border-box;
+}
+
+.ds-propertycard__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ds-propertycard__location {
+  font-size: var(--text-body-2);
+  font-weight: 590;
+  color: var(--color-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ds-propertycard__rating {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing);
+  flex-shrink: 0;
+}
+
+.ds-propertycard__rating-value {
+  font-size: var(--text-body-2);
+  font-weight: 400;
+  color: var(--color-text);
+}
+
+
+
+
+.ds-propertycard__date {
+.ds-propertycard__row--price {
+  justify-content: space-between;
+}
+
+.ds-propertycard__price-group {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.ds-propertycard__price {
+  font-size: var(--text-body-2);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.ds-propertycard__price-night {
+  font-size: var(--text-body-2);
+  font-weight: 400;
+  color: var(--color-text);
+}
+  font-size: var(--text-body-2);
+  font-weight: 400;
+  color: var(--color-neutral-08);
+}

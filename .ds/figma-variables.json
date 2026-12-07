@@ -1,10 +1,12 @@
 {
   "$comment": "scripts/figma-tokens.mjs 가 Figma MCP 로 가져온 변수. 손으로 고치지 말고 다시 가져온다. 우리 쪽 정의는 .ds/source.json.",
   "schema_version": "1.0",
-  "file_key": "kXLYVVINrg9PXxj3ov9GlF",
-  "imported_at": "2026-11-19T04:37:21.528Z",
+  "file_key": "HjQgKobgYrBGsDcBfXBaEZ",
+  "imported_at": "2026-12-07T08:39:49.904Z",
   "nodes": [
-    "245:3518"
+    "245:3518",
+    "389:2751",
+    "3302:1319"
   ],
   "collections": [
     {
@@ -155,6 +157,964 @@
           "type": "COLOR",
           "value": "#D3D3D3",
           "figmaName": "Neutral 04"
+        },
+        {
+          "id": "figma-colour/text/shade-02",
+          "name": "colour/text/shade-02",
+          "type": "COLOR",
+          "value": "#222222",
+          "figmaName": "Colour / Text / Shade 02"
+        },
+        {
+          "id": "figma-colour/neutral/neutral-06",
+          "name": "colour/neutral/neutral-06",
+          "type": "COLOR",
+          "value": "#B0B0B0",
+          "figmaName": "Colour / Neutral / Neutral 06"
+        },
+        {
+          "id": "figma-colour/background/shade-01",
+          "name": "colour/background/shade-01",
+          "type": "COLOR",
+          "value": "#FFFFFF",
+          "figmaName": "Colour / Background / Shade 01"
+        },
+        {
+          "id": "figma-colour/border/neutral-03",
+          "name": "colour/border/neutral-03",
+          "type": "COLOR",
+          "value": "#DDDDDD",
+          "figmaName": "Colour / Border / Neutral 03"
+        },
+        {
+          "id": "figma-colour/neutral/neutral-08",
+          "name": "colour/neutral/neutral-08",
+          "type": "COLOR",
+          "value": "#5E5E5E",
+          "figmaName": "Colour / Neutral / Neutral 08"
+        },
+        {
+          "id": "figma-colour/text/shade-02---30%",
+          "name": "colour/text/shade-02---30%",
+          "type": "COLOR",
+          "value": "#222222",
+          "figmaName": "Colour / Text / Shade 02 - 30%"
+        },
+        {
+          "id": "figma-colour/text/primary",
+          "name": "colour/text/primary",
+          "type": "COLOR",
+          "value": "#222222",
+          "figmaName": "colour/text/primary"
+        },
+        {
+          "id": "figma-colour/text/secondary",
+          "name": "colour/text/secondary",
+          "type": "COLOR",
+          "value": "#6C6C6C",
+          "figmaName": "colour/text/secondary"
+        },
+        {
+          "id": "figma-colour/background/footer",
+          "name": "colour/background/footer",
+          "type": "COLOR",
+          "value": "#222222",
+          "figmaName": "colour/background/footer"
+        },
+        {
+          "id": "figma-colour/background/footer/existing-neutral-15",
+          "name": "colour/background/footer/existing-neutral-15",
+          "type": "COLOR",
+          "value": "#DDDDDD",
+          "figmaName": "colour/background/footer/existing-neutral-15"
+        },
+        {
+          "id": "figma-fills---vibrant-(use-plus-lighter-|-darker)/quaternary",
+          "name": "fills---vibrant-(use-plus-lighter-|-darker)/quaternary",
+          "type": "COLOR",
+          "value": "#F7F7F7",
+          "figmaName": "Fills - Vibrant (Use Plus Lighter | Darker)/Quaternary"
+        },
+        {
+          "id": "figma-var(--sds-color-icon-default-default)",
+          "name": "var(--sds-color-icon-default-default)",
+          "type": "COLOR",
+          "value": "#FFFFFF",
+          "figmaName": "var(--sds-color-icon-default-default)"
+        },
+        {
+          "id": "figma-colour/border/footer",
+          "name": "colour/border/footer",
+          "type": "COLOR",
+          "value": "#EBEBEB",
+          "figmaName": "colour/border/footer"
+        },
+        {
+          "id": "figma-colour/background/page",
+          "name": "colour/background/page",
+          "type": "COLOR",
+          "value": "#FFFFFF",
+          "figmaName": "colour/background/page"
+        },
+        {
+          "id": "figma-fills---vibrant-(use-plus-lighter-|-darker)/tertiary",
+          "name": "fills---vibrant-(use-plus-lighter-|-darker)/tertiary",
+          "type": "COLOR",
+          "value": "#F2F2F2",
+          "figmaName": "Fills - Vibrant (Use Plus Lighter | Darker)/Tertiary"
+        },
+        {
+          "id": "figma-colour/text/primary/existing-neutral-9",
+          "name": "colour/text/primary/existing-neutral-9",
+          "type": "COLOR",
+          "value": "#000000",
+          "figmaName": "colour/text/primary/existing-neutral-9"
+        },
+        {
+          "id": "figma-colour/background/booking",
+          "name": "colour/background/booking",
+          "type": "COLOR",
+          "value": "#DDDDDD",
+          "figmaName": "colour/background/booking"
+        },
+        {
+          "id": "figma-colour/background/neutral-01",
+          "name": "colour/background/neutral-01",
+          "type": "COLOR",
+          "value": "#F7F7F7",
+          "figmaName": "Colour / Background / Neutral 01"
+        },
+        {
+          "id": "figma-colour/background/highlights",
+          "name": "colour/background/highlights",
+          "type": "COLOR",
+          "value": "#FFFFFF",
+          "figmaName": "colour/background/highlights"
+        },
+        {
+          "id": "figma-grays/white",
+          "name": "grays/white",
+          "type": "COLOR",
+          "value": "#FFFFFF",
+          "figmaName": "Grays/White"
+        },
+        {
+          "id": "figma-colour/background/highlights/existing-neutral-15",
+          "name": "colour/background/highlights/existing-neutral-15",
+          "type": "COLOR",
+          "value": "#DDDDDD",
+          "figmaName": "colour/background/highlights/existing-neutral-15"
+        },
+        {
+          "id": "figma-colour/neutral/neutral-04",
+          "name": "colour/neutral/neutral-04",
+          "type": "COLOR",
+          "value": "#D3D3D3",
+          "figmaName": "Colour / Neutral / Neutral 04"
+        },
+        {
+          "id": "figma-colour/neutral/neutral-07",
+          "name": "colour/neutral/neutral-07",
+          "type": "COLOR",
+          "value": "#717171",
+          "figmaName": "Colour / Neutral / Neutral 07"
+        }
+      ]
+    },
+    {
+      "name": "Figma Layout",
+      "modes": [
+        {
+          "id": "f2",
+          "name": "Mode 1"
+        }
+      ],
+      "variables": [
+        {
+          "id": "figma-spacing/navigation/gap-20",
+          "name": "spacing/navigation/gap-20",
+          "type": "FLOAT",
+          "value": 20,
+          "figmaName": "spacing/navigation/gap-20"
+        },
+        {
+          "id": "figma-spacing/gallery/gap-24",
+          "name": "spacing/gallery/gap-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/gallery/gap-24"
+        },
+        {
+          "id": "figma-spacing/gallery/gap-20",
+          "name": "spacing/gallery/gap-20",
+          "type": "FLOAT",
+          "value": 20,
+          "figmaName": "spacing/gallery/gap-20"
+        },
+        {
+          "id": "figma-spacing/gallery/gap-48",
+          "name": "spacing/gallery/gap-48",
+          "type": "FLOAT",
+          "value": 48,
+          "figmaName": "spacing/gallery/gap-48"
+        },
+        {
+          "id": "figma-spacing/gallery/gap-32",
+          "name": "spacing/gallery/gap-32",
+          "type": "FLOAT",
+          "value": 32,
+          "figmaName": "spacing/gallery/gap-32"
+        },
+        {
+          "id": "figma-spacing/page/gap-57",
+          "name": "spacing/page/gap-57",
+          "type": "FLOAT",
+          "value": 57,
+          "figmaName": "spacing/page/gap-57"
+        },
+        {
+          "id": "figma-radius/page/16",
+          "name": "radius/page/16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "radius/page/16"
+        },
+        {
+          "id": "figma-spacing/navigation/gap-24",
+          "name": "spacing/navigation/gap-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/navigation/gap-24"
+        },
+        {
+          "id": "figma-spacing/navigation/gap-16",
+          "name": "spacing/navigation/gap-16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "spacing/navigation/gap-16"
+        },
+        {
+          "id": "figma-spacing/navigation/padding-left-80",
+          "name": "spacing/navigation/padding-left-80",
+          "type": "FLOAT",
+          "value": 80,
+          "figmaName": "spacing/navigation/padding-left-80"
+        },
+        {
+          "id": "figma-spacing/navigation/padding-top-24",
+          "name": "spacing/navigation/padding-top-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/navigation/padding-top-24"
+        },
+        {
+          "id": "figma-spacing/navigation/padding-right-80",
+          "name": "spacing/navigation/padding-right-80",
+          "type": "FLOAT",
+          "value": 80,
+          "figmaName": "spacing/navigation/padding-right-80"
+        },
+        {
+          "id": "figma-spacing/navigation/padding-bottom-24",
+          "name": "spacing/navigation/padding-bottom-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/navigation/padding-bottom-24"
+        },
+        {
+          "id": "figma-radius/navigation/16",
+          "name": "radius/navigation/16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "radius/navigation/16"
+        },
+        {
+          "id": "figma-elevation-01",
+          "name": "elevation-01",
+          "type": "STRING",
+          "category": "SHADOW",
+          "value": "0px 4px 18px 0px #0000002B",
+          "figmaName": "Elevation 01"
+        },
+        {
+          "id": "figma-size/title-2",
+          "name": "size/title-2",
+          "type": "FLOAT",
+          "value": 22,
+          "figmaName": "Size/Title 2"
+        },
+        {
+          "id": "figma-xxlarge/headline",
+          "name": "xxlarge/headline",
+          "type": "FLOAT",
+          "value": 26,
+          "figmaName": "xxLarge/Headline"
+        },
+        {
+          "id": "figma-small/subheadline",
+          "name": "small/subheadline",
+          "type": "FLOAT",
+          "value": 18,
+          "figmaName": "Small/Subheadline"
+        },
+        {
+          "id": "figma-var(--sds-size-space-400)",
+          "name": "var(--sds-size-space-400)",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "var(--sds-size-space-400)"
+        },
+        {
+          "id": "figma-radius/footer/8",
+          "name": "radius/footer/8",
+          "type": "FLOAT",
+          "value": 8,
+          "figmaName": "radius/footer/8"
+        },
+        {
+          "id": "figma-spacing/footer/padding-top-11",
+          "name": "spacing/footer/padding-top-11",
+          "type": "FLOAT",
+          "value": 11,
+          "figmaName": "spacing/footer/padding-top-11"
+        },
+        {
+          "id": "figma-spacing/footer/padding-bottom-11",
+          "name": "spacing/footer/padding-bottom-11",
+          "type": "FLOAT",
+          "value": 11,
+          "figmaName": "spacing/footer/padding-bottom-11"
+        },
+        {
+          "id": "figma-spacing/footer/padding-left-18",
+          "name": "spacing/footer/padding-left-18",
+          "type": "FLOAT",
+          "value": 18,
+          "figmaName": "spacing/footer/padding-left-18"
+        },
+        {
+          "id": "figma-spacing/footer/padding-right-18",
+          "name": "spacing/footer/padding-right-18",
+          "type": "FLOAT",
+          "value": 18,
+          "figmaName": "spacing/footer/padding-right-18"
+        },
+        {
+          "id": "figma-var(--sds-size-space-100)",
+          "name": "var(--sds-size-space-100)",
+          "type": "FLOAT",
+          "value": 4,
+          "figmaName": "var(--sds-size-space-100)"
+        },
+        {
+          "id": "figma-var(--sds-size-space-800)",
+          "name": "var(--sds-size-space-800)",
+          "type": "FLOAT",
+          "value": 32,
+          "figmaName": "var(--sds-size-space-800)"
+        },
+        {
+          "id": "figma-var(--sds-size-space-200)",
+          "name": "var(--sds-size-space-200)",
+          "type": "FLOAT",
+          "value": 8,
+          "figmaName": "var(--sds-size-space-200)"
+        },
+        {
+          "id": "figma-var(--sds-size-space-1200)",
+          "name": "var(--sds-size-space-1200)",
+          "type": "FLOAT",
+          "value": 48,
+          "figmaName": "var(--sds-size-space-1200)"
+        },
+        {
+          "id": "figma-spacing/footer/padding-top-48",
+          "name": "spacing/footer/padding-top-48",
+          "type": "FLOAT",
+          "value": 48,
+          "figmaName": "spacing/footer/padding-top-48"
+        },
+        {
+          "id": "figma-spacing/footer/padding-bottom-48",
+          "name": "spacing/footer/padding-bottom-48",
+          "type": "FLOAT",
+          "value": 48,
+          "figmaName": "spacing/footer/padding-bottom-48"
+        },
+        {
+          "id": "figma-radius/footer/12",
+          "name": "radius/footer/12",
+          "type": "FLOAT",
+          "value": 12,
+          "figmaName": "radius/footer/12"
+        },
+        {
+          "id": "figma-spacing/footer/gap-20",
+          "name": "spacing/footer/gap-20",
+          "type": "FLOAT",
+          "value": 20,
+          "figmaName": "spacing/footer/gap-20"
+        },
+        {
+          "id": "figma-var(--sds-size-space-600)",
+          "name": "var(--sds-size-space-600)",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "var(--sds-size-space-600)"
+        },
+        {
+          "id": "figma-spacing/footer/padding-bottom-80",
+          "name": "spacing/footer/padding-bottom-80",
+          "type": "FLOAT",
+          "value": 80,
+          "figmaName": "spacing/footer/padding-bottom-80"
+        },
+        {
+          "id": "figma-spacing/navigation/gap-8",
+          "name": "spacing/navigation/gap-8",
+          "type": "FLOAT",
+          "value": 8,
+          "figmaName": "spacing/navigation/gap-8"
+        },
+        {
+          "id": "figma-spacing/navigation/padding-right-8",
+          "name": "spacing/navigation/padding-right-8",
+          "type": "FLOAT",
+          "value": 8,
+          "figmaName": "spacing/navigation/padding-right-8"
+        },
+        {
+          "id": "figma-radius/navigation/8",
+          "name": "radius/navigation/8",
+          "type": "FLOAT",
+          "value": 8,
+          "figmaName": "radius/navigation/8"
+        },
+        {
+          "id": "figma-radius/gallery/12",
+          "name": "radius/gallery/12",
+          "type": "FLOAT",
+          "value": 12,
+          "figmaName": "radius/gallery/12"
+        },
+        {
+          "id": "figma-spacing/gallery/gap-12",
+          "name": "spacing/gallery/gap-12",
+          "type": "FLOAT",
+          "value": 12,
+          "figmaName": "spacing/gallery/gap-12"
+        },
+        {
+          "id": "figma-radius/gallery/16",
+          "name": "radius/gallery/16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "radius/gallery/16"
+        },
+        {
+          "id": "figma-spacing/gallery/gap-16",
+          "name": "spacing/gallery/gap-16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "spacing/gallery/gap-16"
+        },
+        {
+          "id": "figma-radius/booking/12",
+          "name": "radius/booking/12",
+          "type": "FLOAT",
+          "value": 12,
+          "figmaName": "radius/booking/12"
+        },
+        {
+          "id": "figma-spacing/booking/padding-top-1",
+          "name": "spacing/booking/padding-top-1",
+          "type": "FLOAT",
+          "value": 1,
+          "figmaName": "spacing/booking/padding-top-1"
+        },
+        {
+          "id": "figma-spacing/booking/gap-16",
+          "name": "spacing/booking/gap-16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "spacing/booking/gap-16"
+        },
+        {
+          "id": "figma-spacing/booking/padding-left-4",
+          "name": "spacing/booking/padding-left-4",
+          "type": "FLOAT",
+          "value": 4,
+          "figmaName": "spacing/booking/padding-left-4"
+        },
+        {
+          "id": "figma-spacing/booking/padding-right-4",
+          "name": "spacing/booking/padding-right-4",
+          "type": "FLOAT",
+          "value": 4,
+          "figmaName": "spacing/booking/padding-right-4"
+        },
+        {
+          "id": "figma-spacing/booking/padding-bottom-4",
+          "name": "spacing/booking/padding-bottom-4",
+          "type": "FLOAT",
+          "value": 4,
+          "figmaName": "spacing/booking/padding-bottom-4"
+        },
+        {
+          "id": "figma-spacing/booking/gap-2",
+          "name": "spacing/booking/gap-2",
+          "type": "FLOAT",
+          "value": 2,
+          "figmaName": "spacing/booking/gap-2"
+        },
+        {
+          "id": "figma-spacing/booking/padding-bottom-3",
+          "name": "spacing/booking/padding-bottom-3",
+          "type": "FLOAT",
+          "value": 3,
+          "figmaName": "spacing/booking/padding-bottom-3"
+        },
+        {
+          "id": "figma-spacing/booking/gap-24",
+          "name": "spacing/booking/gap-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/booking/gap-24"
+        },
+        {
+          "id": "figma-spacing/reviews/gap-2",
+          "name": "spacing/reviews/gap-2",
+          "type": "FLOAT",
+          "value": 2,
+          "figmaName": "spacing/reviews/gap-2"
+        },
+        {
+          "id": "figma-spacing/reviews/gap-3",
+          "name": "spacing/reviews/gap-3",
+          "type": "FLOAT",
+          "value": 3,
+          "figmaName": "spacing/reviews/gap-3"
+        },
+        {
+          "id": "figma-spacing/reviews/padding-bottom-3",
+          "name": "spacing/reviews/padding-bottom-3",
+          "type": "FLOAT",
+          "value": 3,
+          "figmaName": "spacing/reviews/padding-bottom-3"
+        },
+        {
+          "id": "figma-spacing/booking/padding-left-26",
+          "name": "spacing/booking/padding-left-26",
+          "type": "FLOAT",
+          "value": 26,
+          "figmaName": "spacing/booking/padding-left-26"
+        },
+        {
+          "id": "figma-spacing/booking/padding-top-22",
+          "name": "spacing/booking/padding-top-22",
+          "type": "FLOAT",
+          "value": 22,
+          "figmaName": "spacing/booking/padding-top-22"
+        },
+        {
+          "id": "figma-spacing/booking/padding-right-26",
+          "name": "spacing/booking/padding-right-26",
+          "type": "FLOAT",
+          "value": 26,
+          "figmaName": "spacing/booking/padding-right-26"
+        },
+        {
+          "id": "figma-spacing/booking/padding-bottom-22",
+          "name": "spacing/booking/padding-bottom-22",
+          "type": "FLOAT",
+          "value": 22,
+          "figmaName": "spacing/booking/padding-bottom-22"
+        },
+        {
+          "id": "figma-spacing/reviews/padding-top-2",
+          "name": "spacing/reviews/padding-top-2",
+          "type": "FLOAT",
+          "value": 2,
+          "figmaName": "spacing/reviews/padding-top-2"
+        },
+        {
+          "id": "figma-spacing/highlights/gap-4",
+          "name": "spacing/highlights/gap-4",
+          "type": "FLOAT",
+          "value": 4,
+          "figmaName": "spacing/highlights/gap-4"
+        },
+        {
+          "id": "figma-spacing/highlights/gap-12",
+          "name": "spacing/highlights/gap-12",
+          "type": "FLOAT",
+          "value": 12,
+          "figmaName": "spacing/highlights/gap-12"
+        },
+        {
+          "id": "figma-spacing/highlights/padding-left-16",
+          "name": "spacing/highlights/padding-left-16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "spacing/highlights/padding-left-16"
+        },
+        {
+          "id": "figma-spacing/highlights/padding-top-18",
+          "name": "spacing/highlights/padding-top-18",
+          "type": "FLOAT",
+          "value": 18,
+          "figmaName": "spacing/highlights/padding-top-18"
+        },
+        {
+          "id": "figma-spacing/highlights/padding-right-16",
+          "name": "spacing/highlights/padding-right-16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "spacing/highlights/padding-right-16"
+        },
+        {
+          "id": "figma-spacing/highlights/padding-bottom-18",
+          "name": "spacing/highlights/padding-bottom-18",
+          "type": "FLOAT",
+          "value": 18,
+          "figmaName": "spacing/highlights/padding-bottom-18"
+        },
+        {
+          "id": "figma-radius/highlights/12",
+          "name": "radius/highlights/12",
+          "type": "FLOAT",
+          "value": 12,
+          "figmaName": "radius/highlights/12"
+        },
+        {
+          "id": "figma-spacing/highlights/padding-top-2",
+          "name": "spacing/highlights/padding-top-2",
+          "type": "FLOAT",
+          "value": 2,
+          "figmaName": "spacing/highlights/padding-top-2"
+        },
+        {
+          "id": "figma-spacing/highlights/gap-16",
+          "name": "spacing/highlights/gap-16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "spacing/highlights/gap-16"
+        },
+        {
+          "id": "figma-radius/highlights/20",
+          "name": "radius/highlights/20",
+          "type": "FLOAT",
+          "value": 20,
+          "figmaName": "radius/highlights/20"
+        },
+        {
+          "id": "figma-spacing/highlights/gap-24",
+          "name": "spacing/highlights/gap-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/highlights/gap-24"
+        },
+        {
+          "id": "figma-spacing/accommodation/gap-24",
+          "name": "spacing/accommodation/gap-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/accommodation/gap-24"
+        },
+        {
+          "id": "figma-spacing/accommodation/gap-20",
+          "name": "spacing/accommodation/gap-20",
+          "type": "FLOAT",
+          "value": 20,
+          "figmaName": "spacing/accommodation/gap-20"
+        },
+        {
+          "id": "figma-spacing/accommodation/gap-8",
+          "name": "spacing/accommodation/gap-8",
+          "type": "FLOAT",
+          "value": 8,
+          "figmaName": "spacing/accommodation/gap-8"
+        },
+        {
+          "id": "figma-spacing/accommodation/padding-left-16",
+          "name": "spacing/accommodation/padding-left-16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "spacing/accommodation/padding-left-16"
+        },
+        {
+          "id": "figma-spacing/accommodation/padding-top-16",
+          "name": "spacing/accommodation/padding-top-16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "spacing/accommodation/padding-top-16"
+        },
+        {
+          "id": "figma-spacing/accommodation/padding-right-16",
+          "name": "spacing/accommodation/padding-right-16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "spacing/accommodation/padding-right-16"
+        },
+        {
+          "id": "figma-spacing/accommodation/padding-bottom-16",
+          "name": "spacing/accommodation/padding-bottom-16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "spacing/accommodation/padding-bottom-16"
+        },
+        {
+          "id": "figma-radius/accommodation/10",
+          "name": "radius/accommodation/10",
+          "type": "FLOAT",
+          "value": 10,
+          "figmaName": "radius/accommodation/10"
+        },
+        {
+          "id": "figma-spacing/accommodation/gap-16",
+          "name": "spacing/accommodation/gap-16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "spacing/accommodation/gap-16"
+        },
+        {
+          "id": "figma-spacing/booking/gap-20",
+          "name": "spacing/booking/gap-20",
+          "type": "FLOAT",
+          "value": 20,
+          "figmaName": "spacing/booking/gap-20"
+        },
+        {
+          "id": "figma-elevation-03",
+          "name": "elevation-03",
+          "type": "STRING",
+          "category": "SHADOW",
+          "value": "0px 6px 16px 0px #0000001F",
+          "figmaName": "Elevation 03"
+        },
+        {
+          "id": "figma-spacing/booking/padding-right-16",
+          "name": "spacing/booking/padding-right-16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "spacing/booking/padding-right-16"
+        },
+        {
+          "id": "figma-radius/booking/4",
+          "name": "radius/booking/4",
+          "type": "FLOAT",
+          "value": 4,
+          "figmaName": "radius/booking/4"
+        },
+        {
+          "id": "figma-spacing/booking/padding-top-8",
+          "name": "spacing/booking/padding-top-8",
+          "type": "FLOAT",
+          "value": 8,
+          "figmaName": "spacing/booking/padding-top-8"
+        },
+        {
+          "id": "figma-spacing/booking/padding-left-24",
+          "name": "spacing/booking/padding-left-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/booking/padding-left-24"
+        },
+        {
+          "id": "figma-spacing/booking/padding-top-24",
+          "name": "spacing/booking/padding-top-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/booking/padding-top-24"
+        },
+        {
+          "id": "figma-spacing/booking/padding-right-24",
+          "name": "spacing/booking/padding-right-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/booking/padding-right-24"
+        },
+        {
+          "id": "figma-spacing/booking/padding-bottom-24",
+          "name": "spacing/booking/padding-bottom-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/booking/padding-bottom-24"
+        },
+        {
+          "id": "figma-radius/booking/16",
+          "name": "radius/booking/16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "radius/booking/16"
+        },
+        {
+          "id": "figma-spacing/booking/gap-59",
+          "name": "spacing/booking/gap-59",
+          "type": "FLOAT",
+          "value": 59,
+          "figmaName": "spacing/booking/gap-59"
+        },
+        {
+          "id": "figma-spacing/reviews/gap-50",
+          "name": "spacing/reviews/gap-50",
+          "type": "FLOAT",
+          "value": 50,
+          "figmaName": "spacing/reviews/gap-50"
+        },
+        {
+          "id": "figma-spacing/reviews/padding-left-24",
+          "name": "spacing/reviews/padding-left-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/reviews/padding-left-24"
+        },
+        {
+          "id": "figma-spacing/reviews/padding-top-50",
+          "name": "spacing/reviews/padding-top-50",
+          "type": "FLOAT",
+          "value": 50,
+          "figmaName": "spacing/reviews/padding-top-50"
+        },
+        {
+          "id": "figma-spacing/reviews/padding-right-24",
+          "name": "spacing/reviews/padding-right-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/reviews/padding-right-24"
+        },
+        {
+          "id": "figma-spacing/reviews/padding-bottom-24",
+          "name": "spacing/reviews/padding-bottom-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/reviews/padding-bottom-24"
+        },
+        {
+          "id": "figma-radius/reviews/12",
+          "name": "radius/reviews/12",
+          "type": "FLOAT",
+          "value": 12,
+          "figmaName": "radius/reviews/12"
+        },
+        {
+          "id": "figma-spacing/reviews/padding-top-24",
+          "name": "spacing/reviews/padding-top-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/reviews/padding-top-24"
+        },
+        {
+          "id": "figma-spacing/reviews/gap-16",
+          "name": "spacing/reviews/gap-16",
+          "type": "FLOAT",
+          "value": 16,
+          "figmaName": "spacing/reviews/gap-16"
+        },
+        {
+          "id": "figma-spacing/reviews/gap-64",
+          "name": "spacing/reviews/gap-64",
+          "type": "FLOAT",
+          "value": 64,
+          "figmaName": "spacing/reviews/gap-64"
+        },
+        {
+          "id": "figma-spacing/footer/gap-24",
+          "name": "spacing/footer/gap-24",
+          "type": "FLOAT",
+          "value": 24,
+          "figmaName": "spacing/footer/gap-24"
+        },
+        {
+          "id": "figma-spacing/page/gap-48",
+          "name": "spacing/page/gap-48",
+          "type": "FLOAT",
+          "value": 48,
+          "figmaName": "spacing/page/gap-48"
+        },
+        {
+          "id": "figma-spacing/page/padding-left-80",
+          "name": "spacing/page/padding-left-80",
+          "type": "FLOAT",
+          "value": 80,
+          "figmaName": "spacing/page/padding-left-80"
+        },
+        {
+          "id": "figma-spacing/page/padding-top-48",
+          "name": "spacing/page/padding-top-48",
+          "type": "FLOAT",
+          "value": 48,
+          "figmaName": "spacing/page/padding-top-48"
+        },
+        {
+          "id": "figma-spacing/page/padding-right-80",
+          "name": "spacing/page/padding-right-80",
+          "type": "FLOAT",
+          "value": 80,
+          "figmaName": "spacing/page/padding-right-80"
+        },
+        {
+          "id": "figma-spacing/page/padding-bottom-64",
+          "name": "spacing/page/padding-bottom-64",
+          "type": "FLOAT",
+          "value": 64,
+          "figmaName": "spacing/page/padding-bottom-64"
+        },
+        {
+          "id": "figma-spacing/footer/padding-left-80",
+          "name": "spacing/footer/padding-left-80",
+          "type": "FLOAT",
+          "value": 80,
+          "figmaName": "spacing/footer/padding-left-80"
+        },
+        {
+          "id": "figma-spacing/footer/padding-top-32",
+          "name": "spacing/footer/padding-top-32",
+          "type": "FLOAT",
+          "value": 32,
+          "figmaName": "spacing/footer/padding-top-32"
+        },
+        {
+          "id": "figma-spacing/footer/padding-right-80",
+          "name": "spacing/footer/padding-right-80",
+          "type": "FLOAT",
+          "value": 80,
+          "figmaName": "spacing/footer/padding-right-80"
+        },
+        {
+          "id": "figma-spacing/footer/padding-bottom-32",
+          "name": "spacing/footer/padding-bottom-32",
+          "type": "FLOAT",
+          "value": 32,
+          "figmaName": "spacing/footer/padding-bottom-32"
+        },
+        {
+          "id": "figma-spacing/footer/gap-12",
+          "name": "spacing/footer/gap-12",
+          "type": "FLOAT",
+          "value": 12,
+          "figmaName": "spacing/footer/gap-12"
+        },
+        {
+          "id": "figma-spacing/footer/gap-32",
+          "name": "spacing/footer/gap-32",
+          "type": "FLOAT",
+          "value": 32,
+          "figmaName": "spacing/footer/gap-32"
+        },
+        {
+          "id": "figma-spacing/footer/padding-top-40",
+          "name": "spacing/footer/padding-top-40",
+          "type": "FLOAT",
+          "value": 40,
+          "figmaName": "spacing/footer/padding-top-40"
+        },
+        {
+          "id": "figma-spacing/footer/padding-bottom-40",
+          "name": "spacing/footer/padding-bottom-40",
+          "type": "FLOAT",
+          "value": 40,
+          "figmaName": "spacing/footer/padding-bottom-40"
         }
       ]
     }
@@ -208,6 +1168,403 @@
         "questions": [
           "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
         ]
+      },
+      {
+        "name": "Body Copy/16pt Semibold",
+        "raw": "Font(family: \"SF Pro\", style: Semibold, size: 16, weight: 590, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Semibold",
+          "size": "16",
+          "weight": "590",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Body Copy/16pt Regular",
+        "raw": "Font(family: \"SF Pro\", style: Regular, size: 16, weight: 400, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Regular",
+          "size": "16",
+          "weight": "400",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Body Copy/14pt Semibold",
+        "raw": "Font(family: \"SF Pro\", style: Semibold, size: 14, weight: 590, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Semibold",
+          "size": "14",
+          "weight": "590",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Body Copy/14pt Regular",
+        "raw": "Font(family: \"SF Pro\", style: Regular, size: 14, weight: 400, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Regular",
+          "size": "14",
+          "weight": "400",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Header/22pt Semibold",
+        "raw": "Font(family: \"SF Pro\", style: Semibold, size: 22, weight: 590, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Semibold",
+          "size": "22",
+          "weight": "590",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Body Copy/12pt Semibold",
+        "raw": "Font(family: \"SF Pro\", style: Semibold, size: 12, weight: 590, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Semibold",
+          "size": "12",
+          "weight": "590",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Typography / Body Copy / 16pt Semibold",
+        "raw": "Font(family: \"SF Pro\", style: Semibold, size: 16, weight: 590, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Semibold",
+          "size": "16",
+          "weight": "590",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "var(--sds-typography-weight-medium)",
+        "raw": "500",
+        "fields": null,
+        "questions": [
+          "글자 변수/참조의 실제 값과 사용할 역할을 확인하세요."
+        ]
+      },
+      {
+        "name": "var(--sds-typography-body-size-small)",
+        "raw": "14",
+        "fields": null,
+        "questions": [
+          "글자 변수/참조의 실제 값과 사용할 역할을 확인하세요."
+        ]
+      },
+      {
+        "name": "var(--sds-typography-subheading-font-weight)",
+        "raw": "400",
+        "fields": null,
+        "questions": [
+          "글자 변수/참조의 실제 값과 사용할 역할을 확인하세요."
+        ]
+      },
+      {
+        "name": "var(--sds-typography-weight-regular)",
+        "raw": "400",
+        "fields": null,
+        "questions": [
+          "글자 변수/참조의 실제 값과 사용할 역할을 확인하세요."
+        ]
+      },
+      {
+        "name": "var(--sds-typography-code-size-small)",
+        "raw": "14",
+        "fields": null,
+        "questions": [
+          "글자 변수/참조의 실제 값과 사용할 역할을 확인하세요."
+        ]
+      },
+      {
+        "name": "Typography / Body Copy / 13pt Semibold",
+        "raw": "Font(family: \"SF Pro\", style: Semibold, size: 13, weight: 590, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Semibold",
+          "size": "13",
+          "weight": "590",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Typography / Body Copy / 13pt Regular",
+        "raw": "Font(family: \"SF Pro\", style: Regular, size: 13, weight: 400, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Regular",
+          "size": "13",
+          "weight": "400",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Typography / Body Copy / 14pt Semibold",
+        "raw": "Font(family: \"SF Pro\", style: Semibold, size: 14, weight: 590, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Semibold",
+          "size": "14",
+          "weight": "590",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Typography / Body Copy / 12pt Semibold",
+        "raw": "Font(family: \"SF Pro\", style: Semibold, size: 12, weight: 590, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Semibold",
+          "size": "12",
+          "weight": "590",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Typography / Body Copy / 14pt Regular",
+        "raw": "Font(family: \"SF Pro\", style: Regular, size: 14, weight: 400, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Regular",
+          "size": "14",
+          "weight": "400",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Typography / Header / 22pt Semibold",
+        "raw": "Font(family: \"SF Pro\", style: Semibold, size: 22, weight: 590, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Semibold",
+          "size": "22",
+          "weight": "590",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Typography / Body Copy / 16pt Regular",
+        "raw": "Font(family: \"SF Pro\", style: Regular, size: 16, weight: 400, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Regular",
+          "size": "16",
+          "weight": "400",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Typography / Body Copy / 18pt Semibold",
+        "raw": "Font(family: \"SF Pro\", style: Semibold, size: 18, weight: 590, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Semibold",
+          "size": "18",
+          "weight": "590",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Typography / Body Copy / 16pt Regular Underlined",
+        "raw": "Font(family: \"SF Pro\", style: Regular, size: 16, weight: 400, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Regular",
+          "size": "16",
+          "weight": "400",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Typography / Micro Text / 10pt Semibold",
+        "raw": "Font(family: \"SF Pro\", style: Semibold, size: 10, weight: 590, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Semibold",
+          "size": "10",
+          "weight": "590",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
       }
     ],
     "questions": [
@@ -215,7 +1572,18 @@
     ]
   },
   "effects": {
-    "converted": [],
+    "converted": [
+      {
+        "name": "elevation-01",
+        "raw": "Effect(type: DROP_SHADOW, color: #0000002B, offset: (0, 4), radius: 18, spread: 0)",
+        "value": "0px 4px 18px 0px #0000002B"
+      },
+      {
+        "name": "elevation-03",
+        "raw": "Effect(type: DROP_SHADOW, color: #0000001F, offset: (0, 6), radius: 16, spread: 0)",
+        "value": "0px 6px 16px 0px #0000001F"
+      }
+    ],
     "review": []
   },
   "gradients": [],
@@ -244,6 +1612,163 @@
     "Body Copy/18pt Semibold": "Font(family: \"SF Pro\", style: Semibold, size: 18, weight: 590, lineHeight: 100, letterSpacing: 0)",
     "Gradient 01": ",,",
     "Gradient 02": "",
-    "Gradient 03": ","
+    "Gradient 03": ",",
+    "Body Copy/16pt Semibold": "Font(family: \"SF Pro\", style: Semibold, size: 16, weight: 590, lineHeight: 100, letterSpacing: 0)",
+    "Body Copy/16pt Regular": "Font(family: \"SF Pro\", style: Regular, size: 16, weight: 400, lineHeight: 100, letterSpacing: 0)",
+    "Body Copy/14pt Semibold": "Font(family: \"SF Pro\", style: Semibold, size: 14, weight: 590, lineHeight: 100, letterSpacing: 0)",
+    "Body Copy/14pt Regular": "Font(family: \"SF Pro\", style: Regular, size: 14, weight: 400, lineHeight: 100, letterSpacing: 0)",
+    "spacing/navigation/gap-20": "20",
+    "Colour / Text / Shade 02": "#222222",
+    "Header/22pt Semibold": "Font(family: \"SF Pro\", style: Semibold, size: 22, weight: 590, lineHeight: 100, letterSpacing: 0)",
+    "Colour / Neutral / Neutral 06": "#B0B0B0",
+    "Colour / Background / Shade 01": "#FFFFFF",
+    "Colour / Border / Neutral 03": "#DDDDDD",
+    "Colour / Neutral / Neutral 08": "#5E5E5E",
+    "Colour / Text / Shade 02 - 30%": "#222222",
+    "spacing/gallery/gap-24": "24",
+    "spacing/gallery/gap-20": "20",
+    "spacing/gallery/gap-48": "48",
+    "spacing/gallery/gap-32": "32",
+    "Body Copy/12pt Semibold": "Font(family: \"SF Pro\", style: Semibold, size: 12, weight: 590, lineHeight: 100, letterSpacing: 0)",
+    "spacing/page/gap-57": "57",
+    "radius/page/16": "16",
+    "Typography / Body Copy / 16pt Semibold": "Font(family: \"SF Pro\", style: Semibold, size: 16, weight: 590, lineHeight: 100, letterSpacing: 0)",
+    "spacing/navigation/gap-24": "24",
+    "spacing/navigation/gap-16": "16",
+    "spacing/navigation/padding-left-80": "80",
+    "spacing/navigation/padding-top-24": "24",
+    "spacing/navigation/padding-right-80": "80",
+    "spacing/navigation/padding-bottom-24": "24",
+    "radius/navigation/16": "16",
+    "Elevation 01": "Effect(type: DROP_SHADOW, color: #0000002B, offset: (0, 4), radius: 18, spread: 0)",
+    "colour/text/primary": "#222222",
+    "Size/Title 2": "22",
+    "xxLarge/Headline": "26",
+    "var(--sds-typography-weight-medium)": "500",
+    "var(--sds-typography-body-size-small)": "14",
+    "Small/Subheadline": "18",
+    "var(--sds-size-space-400)": "16",
+    "radius/footer/8": "8",
+    "colour/text/secondary": "#6c6c6c",
+    "spacing/footer/padding-top-11": "11",
+    "spacing/footer/padding-bottom-11": "11",
+    "colour/background/footer": "#222222",
+    "spacing/footer/padding-left-18": "18",
+    "spacing/footer/padding-right-18": "18",
+    "colour/background/footer/existing-neutral-15": "#dddddd",
+    "var(--sds-typography-subheading-font-weight)": "400",
+    "var(--sds-size-space-100)": "4",
+    "var(--sds-size-space-800)": "32",
+    "var(--sds-size-space-200)": "8",
+    "var(--sds-size-space-1200)": "48",
+    "Fills - Vibrant (Use Plus Lighter | Darker)/Quaternary": "#f7f7f7",
+    "var(--sds-typography-weight-regular)": "400",
+    "spacing/footer/padding-top-48": "48",
+    "spacing/footer/padding-bottom-48": "48",
+    "var(--sds-color-icon-default-default)": "#ffffff",
+    "var(--sds-typography-code-size-small)": "14",
+    "radius/footer/12": "12",
+    "spacing/footer/gap-20": "20",
+    "var(--sds-size-space-600)": "24",
+    "colour/border/footer": "#ebebeb",
+    "spacing/footer/padding-bottom-80": "80",
+    "colour/background/page": "#ffffff",
+    "Typography / Body Copy / 13pt Semibold": "Font(family: \"SF Pro\", style: Semibold, size: 13, weight: 590, lineHeight: 100, letterSpacing: 0)",
+    "Typography / Body Copy / 13pt Regular": "Font(family: \"SF Pro\", style: Regular, size: 13, weight: 400, lineHeight: 100, letterSpacing: 0)",
+    "Typography / Body Copy / 14pt Semibold": "Font(family: \"SF Pro\", style: Semibold, size: 14, weight: 590, lineHeight: 100, letterSpacing: 0)",
+    "Typography / Body Copy / 12pt Semibold": "Font(family: \"SF Pro\", style: Semibold, size: 12, weight: 590, lineHeight: 100, letterSpacing: 0)",
+    "Typography / Body Copy / 14pt Regular": "Font(family: \"SF Pro\", style: Regular, size: 14, weight: 400, lineHeight: 100, letterSpacing: 0)",
+    "Typography / Header / 22pt Semibold": "Font(family: \"SF Pro\", style: Semibold, size: 22, weight: 590, lineHeight: 100, letterSpacing: 0)",
+    "Typography / Body Copy / 16pt Regular": "Font(family: \"SF Pro\", style: Regular, size: 16, weight: 400, lineHeight: 100, letterSpacing: 0)",
+    "spacing/navigation/gap-8": "8",
+    "spacing/navigation/padding-right-8": "8",
+    "radius/navigation/8": "8",
+    "radius/gallery/12": "12",
+    "spacing/gallery/gap-12": "12",
+    "Fills - Vibrant (Use Plus Lighter | Darker)/Tertiary": "#f2f2f2",
+    "radius/gallery/16": "16",
+    "spacing/gallery/gap-16": "16",
+    "colour/text/primary/existing-neutral-9": "#000000",
+    "radius/booking/12": "12",
+    "spacing/booking/padding-top-1": "1",
+    "spacing/booking/gap-16": "16",
+    "Typography / Body Copy / 18pt Semibold": "Font(family: \"SF Pro\", style: Semibold, size: 18, weight: 590, lineHeight: 100, letterSpacing: 0)",
+    "spacing/booking/padding-left-4": "4",
+    "spacing/booking/padding-right-4": "4",
+    "spacing/booking/padding-bottom-4": "4",
+    "spacing/booking/gap-2": "2",
+    "spacing/booking/padding-bottom-3": "3",
+    "spacing/booking/gap-24": "24",
+    "spacing/reviews/gap-2": "2",
+    "spacing/reviews/gap-3": "3",
+    "spacing/reviews/padding-bottom-3": "3",
+    "colour/background/booking": "#dddddd",
+    "spacing/booking/padding-left-26": "26",
+    "spacing/booking/padding-top-22": "22",
+    "spacing/booking/padding-right-26": "26",
+    "spacing/booking/padding-bottom-22": "22",
+    "spacing/reviews/padding-top-2": "2",
+    "spacing/highlights/gap-4": "4",
+    "spacing/highlights/gap-12": "12",
+    "spacing/highlights/padding-left-16": "16",
+    "spacing/highlights/padding-top-18": "18",
+    "spacing/highlights/padding-right-16": "16",
+    "spacing/highlights/padding-bottom-18": "18",
+    "radius/highlights/12": "12",
+    "Colour / Background / Neutral 01": "#F7F7F7",
+    "colour/background/highlights": "#ffffff",
+    "Grays/White": "#ffffff",
+    "spacing/highlights/padding-top-2": "2",
+    "spacing/highlights/gap-16": "16",
+    "radius/highlights/20": "20",
+    "colour/background/highlights/existing-neutral-15": "#dddddd",
+    "spacing/highlights/gap-24": "24",
+    "spacing/accommodation/gap-24": "24",
+    "spacing/accommodation/gap-20": "20",
+    "spacing/accommodation/gap-8": "8",
+    "spacing/accommodation/padding-left-16": "16",
+    "spacing/accommodation/padding-top-16": "16",
+    "spacing/accommodation/padding-right-16": "16",
+    "spacing/accommodation/padding-bottom-16": "16",
+    "radius/accommodation/10": "10",
+    "spacing/accommodation/gap-16": "16",
+    "spacing/booking/gap-20": "20",
+    "Typography / Body Copy / 16pt Regular Underlined": "Font(family: \"SF Pro\", style: Regular, size: 16, weight: 400, lineHeight: 100, letterSpacing: 0)",
+    "Typography / Micro Text / 10pt Semibold": "Font(family: \"SF Pro\", style: Semibold, size: 10, weight: 590, lineHeight: 100, letterSpacing: 0)",
+    "Elevation 03": "Effect(type: DROP_SHADOW, color: #0000001F, offset: (0, 6), radius: 16, spread: 0)",
+    "spacing/booking/padding-right-16": "16",
+    "radius/booking/4": "4",
+    "spacing/booking/padding-top-8": "8",
+    "spacing/booking/padding-left-24": "24",
+    "spacing/booking/padding-top-24": "24",
+    "spacing/booking/padding-right-24": "24",
+    "spacing/booking/padding-bottom-24": "24",
+    "radius/booking/16": "16",
+    "spacing/booking/gap-59": "59",
+    "Colour / Neutral / Neutral 04": "#D3D3D3",
+    "spacing/reviews/gap-50": "50",
+    "spacing/reviews/padding-left-24": "24",
+    "spacing/reviews/padding-top-50": "50",
+    "spacing/reviews/padding-right-24": "24",
+    "spacing/reviews/padding-bottom-24": "24",
+    "radius/reviews/12": "12",
+    "Colour / Neutral / Neutral 07": "#717171",
+    "spacing/reviews/padding-top-24": "24",
+    "spacing/reviews/gap-16": "16",
+    "spacing/reviews/gap-64": "64",
+    "spacing/footer/gap-24": "24",
+    "spacing/page/gap-48": "48",
+    "spacing/page/padding-left-80": "80",
+    "spacing/page/padding-top-48": "48",
+    "spacing/page/padding-right-80": "80",
+    "spacing/page/padding-bottom-64": "64",
+    "spacing/footer/padding-left-80": "80",
+    "spacing/footer/padding-top-32": "32",
+    "spacing/footer/padding-right-80": "80",
+    "spacing/footer/padding-bottom-32": "32",
+    "spacing/footer/gap-12": "12",
+    "spacing/footer/gap-32": "32",
+    "spacing/footer/padding-top-40": "40",
+    "spacing/footer/padding-bottom-40": "40"
   }
 }

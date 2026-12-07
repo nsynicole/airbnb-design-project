@@ -1,7 +1,23 @@
 {
-  "schema_version": 1,
-  "entry": null,
-  "title": null,
+  "schema_version": 2,
+  "title": "Airbnb",
   "locale": "en",
-  "routes": []
+  "pages": [
+    {
+      "name": "Home",
+      "path": "/",
+      "entry": "my-website/pages/HomePage.tsx",
+      "evidence": "my-website/figma/Home.png",
+      "responsive": "1440px desktop",
+      "catalog": {}
+    },
+    {
+      "name": "ListingDetail",
+      "path": "/listing",
+      "entry": "my-website/pages/ListingDetailPage.tsx",
+      "evidence": "my-website/figma/ListingDetail.png",
+      "responsive": "1440px desktop",
+      "catalog": {}
+    }
+  ]
 }

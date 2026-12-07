@@ -1,0 +1,27 @@
+.ds-ratingbreakdown {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 3);
+}
+
+.ds-ratingbreakdown__row {
+  display: grid;
+  grid-template-columns: calc(var(--spacing) * 25) 1fr calc(var(--spacing) * 10);
+  align-items: center;
+  gap: calc(var(--spacing) * 2);
+}
+
+.ds-ratingbreakdown__label {
+  font-size: var(--text-body-2);
+  color: var(--color-text);
+}
+
+.ds-ratingbreakdown__bar {
+  min-width: 0;
+}
+
+.ds-ratingbreakdown__score {
+  font-size: var(--text-body-2);
+  text-align: right;
+  color: var(--color-text-secondary);
+}

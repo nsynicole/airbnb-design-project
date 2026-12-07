@@ -1,0 +1,9 @@
+.ds-reviewcard {
+  gap: calc(var(--spacing) * 2);
+}
+
+.ds-reviewcard__header {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 0.5);
+}

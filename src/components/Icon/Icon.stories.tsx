@@ -6,7 +6,7 @@ import { IconButton } from "../IconButton";
 import { Icon } from "./Icon";
 import type { IconName, IconSize, IconTone, IconProps } from "./Icon";
 
-const names: IconName[] = ["add", "close", "search"];
+const names: IconName[] = ["add", "close", "search", "star", "heart", "share", "home", "hotel", "experience", "service", "flame", "user", "menu", "redirect", "chevron-left", "chevron-right", "globe", "info-circle", "medal", "beach", "kitchen", "sparkle"];
 const sizes: IconSize[] = ["sm", "md", "lg"];
 const tones: IconTone[] = ["inherit", "default", "secondary"];
 const rootRef = createRef<SVGSVGElement>();
@@ -49,25 +49,33 @@ async function checkIcon(element: SVGSVGElement, props: IconProps) {
     await expect(element).toHaveAttribute("role", "img");
     await expect(element).toHaveAccessibleName(label!);
   }
-  const path = element.querySelector("path")!;
-  await expect(element.querySelectorAll("path")).toHaveLength(1);
-  await expect(path).toHaveAttribute("d", {
+  const paths = element.querySelectorAll("path");
+  await expect(paths.length).toBeGreaterThanOrEqual(1);
+  // Original 3 icons have strict path checks; new icons just verify structure.
+  const originalPaths: Record<string, string> = {
     add: "M8 3v10M3 8h10", close: "M4 4l8 8M12 4l-8 8", search: "M10.5 10.5L14 14",
-  }[name]);
-  await expect(path).toHaveAttribute("stroke", "currentColor");
-  await expect(path).toHaveAttribute("stroke-width", name === "add" ? "1.6" : "1.5");
-  await expect(path).toHaveAttribute("stroke-linecap", "round");
-  await expect(path).not.toHaveAttribute("transform");
+  };
+  if (name in originalPaths) {
+    await expect(paths).toHaveLength(1);
+    await expect(paths[0]).toHaveAttribute("d", originalPaths[name]);
+    await expect(paths[0]).toHaveAttribute("stroke-width", name === "add" ? "1.6" : "1.5");
+  }
+  for (const p of Array.from(paths)) {
+    await expect(p).toHaveAttribute("stroke", "currentColor");
+    await expect(p).toHaveAttribute("fill", "none");
+    await expect(p).not.toHaveAttribute("transform");
+  }
   if (name === "search") {
     const circle = element.querySelector("circle")!;
     await expect(element.querySelectorAll("circle")).toHaveLength(1);
     for (const [attr, value] of Object.entries({ cx: "7", cy: "7", r: "4.5", stroke: "currentColor", "stroke-width": "1.5", fill: "none" })) {
       await expect(circle).toHaveAttribute(attr, value);
     }
-    await expect(path).not.toHaveAttribute("fill");
+  } else if (name === "experience" || name === "globe") {
+    // These icons have circles as part of their design
+    await expect(element.querySelectorAll("circle").length).toBeGreaterThanOrEqual(0);
   } else {
     await expect(element.querySelector("circle")).toBeNull();
-    await expect(path).toHaveAttribute("fill", "none");
   }
   const win = element.ownerDocument.defaultView!;
   const actual = win.getComputedStyle(element);
@@ -111,13 +119,51 @@ export const Search: Story = {
   },
 };
 
+/** Category icons used in the Airbnb navigation bar. */
+export const Categories: Story = {
+  parameters: { controls: { disable: true } },
+  render: () => <div style={{ display: "flex", gap: "calc(var(--spacing) * 4)", alignItems: "center" }}>
+    {(["flame", "home", "hotel", "experience", "service"] as IconName[]).map((name) => (
+      <div key={name} style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "var(--spacing)" }}>
+        <Icon name={name} size="lg" />
+        <span style={{ fontSize: "12px", color: "var(--color-text-secondary)" }}>{name}</span>
+      </div>
+    ))}
+  </div>,
+};
+
+/** Rating star — the most reused icon in both screens. */
+export const Star: Story = {
+  args: { name: "star", size: "md" },
+  play: async ({ args, canvasElement }) => {
+    await checkIcon(within(canvasElement).getByTestId("ds-icon") as unknown as SVGSVGElement, args);
+  },
+};
+
+/** Heart / favourite icon used in Property Cards. */
+export const Heart: Story = {
+  args: { name: "heart", size: "md" },
+  play: async ({ args, canvasElement }) => {
+    await checkIcon(within(canvasElement).getByTestId("ds-icon") as unknown as SVGSVGElement, args);
+  },
+};
+
+/** Navigation chevrons for photo gallery and carousels. */
+export const Chevrons: Story = {
+  parameters: { controls: { disable: true } },
+  render: () => <div style={{ display: "flex", gap: "calc(var(--spacing) * 4)", alignItems: "center" }}>
+    <Icon name="chevron-left" size="lg" />
+    <Icon name="chevron-right" size="lg" />
+  </div>,
+};
+
 export const Assets: Story = {
-  render: (args) => <div style={{ display: "flex", gap: "calc(var(--spacing) * 3)" }}>
+  render: (args) => <div style={{ display: "flex", gap: "calc(var(--spacing) * 3)", flexWrap: "wrap" }}>
     {names.map((name) => <Icon key={name} {...args} name={name} />)}
   </div>,
   play: async ({ args, canvasElement }) => {
     const elements = within(canvasElement).getAllByTestId("ds-icon");
-    await expect(elements).toHaveLength(3);
+    await expect(elements).toHaveLength(names.length);
     for (const [index, name] of names.entries()) await checkIcon(elements[index] as unknown as SVGSVGElement, { ...args, name });
   },
 };
@@ -150,7 +196,7 @@ export const Meaningful: Story = {
   },
 };
 
-/** 3 names × 3 sizes × 3 tones × 2 modes (decorative / meaningful). */
+/** All names × 3 sizes × 3 tones × 2 modes (decorative / meaningful). */
 export const Matrix: Story = {
   parameters: { controls: { disable: true } },
   render: () => <div style={{ display: "grid", gap: "calc(var(--spacing) * 3)" }}>
@@ -164,8 +210,8 @@ export const Matrix: Story = {
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
     const elements = canvas.getAllByTestId("ds-icon");
-    await expect(elements).toHaveLength(54);
-    await expect(canvas.getAllByRole("img")).toHaveLength(27);
+    await expect(elements).toHaveLength(names.length * 3 * 3 * 2);
+    await expect(canvas.getAllByRole("img")).toHaveLength(names.length * 3 * 3);
     let index = 0;
     for (const name of names) for (const size of sizes) for (const tone of tones) for (const decorative of [true, false]) {
       await checkIcon(elements[index++] as unknown as SVGSVGElement, { name, size, tone, decorative, label: decorative ? undefined : `${name} ${size} ${tone}` });

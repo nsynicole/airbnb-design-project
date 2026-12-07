@@ -1,0 +1,60 @@
+.ds-bookingcard {
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  gap: calc(var(--spacing) * 4);
+}
+
+.ds-bookingcard__price-header {
+  display: flex;
+  align-items: baseline;
+  gap: calc(var(--spacing) * 1);
+}
+
+.ds-bookingcard__dates {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 3);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: calc(var(--spacing) * 3);
+}
+
+.ds-bookingcard__date {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 0.5);
+}
+
+.ds-bookingcard__login {
+  text-align: center;
+  margin: 0;
+}
+
+.ds-bookingcard__breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 3);
+}
+
+.ds-bookingcard__breakdown-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ds-bookingcard__breakdown-label {
+  text-decoration: underline;
+}
+
+.ds-bookingcard__total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: var(--border-width-thin) solid var(--color-border);
+  padding-top: calc(var(--spacing) * 4);
+}
+
+.ds-bookingcard__report {
+  text-align: center;
+}
