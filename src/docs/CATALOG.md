@@ -1,9 +1,9 @@
-<!-- @ds-generated 1693971003eb1468 — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated b9d0d152e5c46344 — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: 5af9da7a6a2eb1624e84f34ff17bb6ec7b21e401d6658f6167c3355b9b9310c5; Tokens: 5e628b0eab7f83564f6a1111ecdc9f53ff2d11b3d60b8c1edc5c99a3ddfa00e0
+Schema: 1; Inventory: 06d704b9945a2e7f00f6db32ac0807c949103b2b74af2a7989bb7919c93a7244; Tokens: 5e628b0eab7f83564f6a1111ecdc9f53ff2d11b3d60b8c1edc5c99a3ddfa00e0
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -1409,9 +1409,9 @@ Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`, `src/lib/refs.ts`
 Role: Airbnb-style search bar with 4 fields: Where, Check-in, Check-out, Who + Search button. Used in the Hero section of the Homepage.
 Import: `import { SearchBar } from "@/components/SearchBar"`
 Source: `src/components/SearchBar/index.ts`
-Status: unverified; API: supported; Page use: blocked; Auto checks: not_run
-Reason: No starter baseline or student review yet
-Behavior/structure/API: unverified; Visual: unverified
+Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `searchQuery?: string`; default: `""`; Search query value.
@@ -1430,8 +1430,8 @@ Notes written in the code (not proof of review):
 > Airbnb-style search bar with 4 fields: Where, Check-in, Check-out, Who + Search button.
 > Used in the Hero section of the Homepage.
 
-Review scope: `[]`
-Review evidence: `null`
+Review scope: `[{"props":{},"states":["default","hover","focus"]}]`
+Review evidence: `{"reviewer":"NGSNYI","evidenceId":"Storybook: Default, WithQuery, WithDates, WithGuests; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-09T06:45:38.000Z","source":{"kind":"figma","ref":"https://www.figma.com/design/HjQgKobgYrBGsDcBfXBaEZ/ASM2-Airbnb?node-id=3302:1319"}}`
 Versions: `{"codeHash":"0029bf727987919644ac84a3d6a05723bac92af9e2677b8f3835c8bd738de970","cssHash":"76e6734af23f0fe474819a77062fe03b333f578ab1f1b5d1d6173b9dd92d39cd","dependencyHash":"ac6a45de44f8968610141af9a21afc1da7e3aee34f6996b91df078cde8ec17b5","tokensHash":"5e628b0eab7f83564f6a1111ecdc9f53ff2d11b3d60b8c1edc5c99a3ddfa00e0"}`
 Depends on: `pnpm-lock.yaml`, `src/components/Icon/Icon.css`, `src/components/Icon/Icon.tsx`, `src/components/Icon/index.ts`
 
