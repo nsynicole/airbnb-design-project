@@ -16,7 +16,7 @@ const meta = {
   },
   args: { variant: "primary", size: "m", fullWidth: false, loading: false, hasIcon: false, children: "Button", onClick: fn() },
   argTypes: {
-    variant: { control: "inline-radio", options: ["primary", "secondary", "tertiary", "link"] },
+    variant: { control: "inline-radio", options: ["primary", "secondary", "tertiary", "link", "outline"] },
     size: { control: "inline-radio", options: ["l", "m", "s"] },
     fullWidth: { control: "boolean" },
     loading: { control: "boolean" },
@@ -55,6 +55,16 @@ export const Tertiary: Story = {
   },
 };
 
+
+export const Outline: Story = {
+  args: { variant: "outline" },
+  play: async ({ args, canvasElement }) => {
+    const canvas = within(canvasElement);
+    await userEvent.click(canvas.getByTestId("ds-button"));
+    await expect(args.onClick).toHaveBeenCalledTimes(1);
+  },
+};
+
 export const Link: Story = {
   args: { variant: "link" },
   play: async ({ args, canvasElement }) => {
@@ -84,7 +94,7 @@ export const Matrix: Story = {
   parameters: { controls: { disable: true } },
   render: (args) => (
     <div style={{ display: "grid", gap: 16 }}>
-      {(["primary", "secondary", "tertiary", "link"] as const).map((variant) => (
+      {(["primary", "secondary", "tertiary", "link", "outline"] as const).map((variant) => (
         <div key={variant} style={{ display: "flex", gap: 12, alignItems: "center" }}>
           {(["l", "m", "s"] as const).map((size) => (
             <Button key={size} {...args} variant={variant} size={size} />

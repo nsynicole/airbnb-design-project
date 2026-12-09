@@ -1,27 +1,44 @@
 .ds-ratingbreakdown {
   display: flex;
   flex-direction: column;
-  gap: calc(var(--spacing) * 3);
+  gap: calc(var(--spacing) * 2.5);
 }
 
 .ds-ratingbreakdown__row {
   display: grid;
-  grid-template-columns: calc(var(--spacing) * 25) 1fr calc(var(--spacing) * 10);
+  grid-template-columns: 110px 1fr 32px;
   align-items: center;
-  gap: calc(var(--spacing) * 2);
+  gap: calc(var(--spacing) * 3);
 }
 
 .ds-ratingbreakdown__label {
   font-size: var(--text-body-2);
   color: var(--color-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .ds-ratingbreakdown__bar {
   min-width: 0;
 }
 
+/* Override ProgressBar colors for RatingBreakdown */
+.ds-ratingbreakdown .ds-progressbar__track {
+  background: var(--color-neutral-03);
+  height: 4px;
+  border-radius: 2px;
+}
+
+.ds-ratingbreakdown .ds-progressbar__fill {
+  background: var(--color-text);
+  border-radius: 2px;
+}
+
 .ds-ratingbreakdown__score {
-  font-size: var(--text-body-2);
+  font-size: 12px;
+  font-weight: 510;
+  color: var(--color-text);
   text-align: right;
-  color: var(--color-text-secondary);
+  white-space: nowrap;
 }

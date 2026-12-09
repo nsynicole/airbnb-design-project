@@ -145,3 +145,24 @@
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
 }
+
+/* Outline — bordered, transparent background */
+.ds-button--outline {
+  background: transparent;
+  color: var(--color-text);
+  border-color: var(--color-text);
+}
+
+.ds-button--outline:hover:not(:disabled) {
+  background: var(--color-neutral-01);
+}
+
+.ds-button--outline:active:not(:disabled) {
+  background: var(--color-neutral-02);
+}
+
+.ds-button--outline:disabled {
+  background: transparent;
+  border-color: var(--color-text-disabled);
+  color: var(--color-text-disabled);
+}

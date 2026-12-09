@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import { fn } from "@storybook/test";
+import { expect, fn, within } from "@storybook/test";
 import { BookingCard } from "./BookingCard";
 
 const meta = {
@@ -7,16 +7,21 @@ const meta = {
   component: BookingCard,
   tags: ["autodocs"],
   parameters: { layout: "padded" },
-  decorators: [(Story) => <div style={{ padding: "calc(var(--spacing) * 4)", maxWidth: 380 }}><Story /></div>],
+  decorators: [(Story) => <div style={{ padding: "calc(var(--spacing) * 4)", maxWidth: 400 }}><Story /></div>],
   args: {
-    pricePerNight: "$100",
-    checkIn: "1/15/2025",
-    checkOut: "1/20/2025",
-    guests: "2 guests",
-    subtotal: "$500",
-    cleaningFee: "$50",
-    serviceFee: "$70",
-    total: "$620",
+    originalPrice: "$500",
+    pricePerNight: "$440",
+    rating: 4.98,
+    reviewCount: 487,
+    checkIn: "2023-02-06",
+    checkOut: "2023-02-11",
+    guests: "1 guest",
+    nights: 5,
+    subtotal: "2,500",
+    discount: "-$300",
+    cleaningFee: "$200",
+    serviceFee: "$0",
+    total: "$2,400",
     onReserve: fn(),
     onReport: fn(),
   },
@@ -24,4 +29,15 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Default: Story = {};
+export const Default: Story = {
+  play: async ({ canvasElement, args }) => {
+    const card = within(canvasElement).getByTestId("ds-bookingcard");
+    await expect(card).toBeVisible();
+    const reserveBtn = within(canvasElement).getByRole("button", { name: /reserve/i });
+    await expect(reserveBtn).toBeVisible();
+    if (args.onReserve) {
+      reserveBtn.click();
+      await expect(args.onReserve).toHaveBeenCalled();
+    }
+  },
+};

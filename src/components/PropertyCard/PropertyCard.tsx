@@ -9,9 +9,9 @@ export interface PropertyCardProps extends HTMLAttributes<HTMLDivElement> {
   detail?: string;
   rating: number;
   price: string;
-  onFavorite?: () => void;
+  onFavorite?: (e?: React.MouseEvent) => void;
   favorited?: boolean;
-  onRemove?: () => void;
+  onRemove?: (e?: React.MouseEvent) => void;
 }
 
 export const PropertyCard = forwardRef<HTMLDivElement, PropertyCardProps>(function PropertyCard(

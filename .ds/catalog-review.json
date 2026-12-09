@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "components": {
+    "Navigation": {
+      "reviewVersion": 2,
+      "reviewer": "NGSINYI",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/HjQgKobgYrBGsDcBfXBaEZ/ASM2-Airbnb?node-id=3302:1319"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "home"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "listing"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Home, Listing, WithoutTabs; appearance:true, keyboard:true; ",
+      "reviewedAt": "2026-12-09T06:35:59.126Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Home",
+          "file": "src/components/Navigation/Navigation.stories.tsx",
+          "props": {
+            "variant": "home"
+          }
+        },
+        {
+          "story": "Listing",
+          "file": "src/components/Navigation/Navigation.stories.tsx",
+          "props": {
+            "variant": "listing"
+          }
+        },
+        {
+          "story": "WithoutTabs",
+          "file": "src/components/Navigation/Navigation.stories.tsx",
+          "props": {
+            "variant": "home"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "99b3a1de9eebf87a9344c95279374c475402952c37fe880f1e60a0b79d5e87be",
+        "cssHash": "f02473cfbc33a0a6822e44d54913f0cef0fe8893a6594e6679e95f410544c138",
+        "dependencyHash": "ebd9012f37b246d6f6f12edd5621c7b877f1f82e811c1140ec2a628a270af204"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "5e628b0eab7f83564f6a1111ecdc9f53ff2d11b3d60b8c1edc5c99a3ddfa00e0"
+      }
+    }
+  }
+}

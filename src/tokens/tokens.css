@@ -1,7 +1,7 @@
 /**
  * 생성 파일 — 직접 고치지 마세요. `pnpm ds:tokens` 로 다시 만듭니다.
  * 학생 팔레트: 선언/승인 역할만 적용
- * Figma: 학생 Figma / source efbafbb1f8d43538
+ * Figma: 학생 Figma / source 889ebdd05338aaf3
  */
 @import "tailwindcss";
 
@@ -140,6 +140,7 @@
   --font-weight-type-typography-body-copy-18pt-semibold: 590;
   --font-weight-type-typography-header-22pt-semibold: 590;
   --font-weight-type-typography-micro-text-10pt-semibold: 590;
+  --gradient-booking-reservation-card-1: url("data:image/svg+xml;utf8,<svg viewBox='0 0 325 51' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(33.785 -5.5463e-7 0.0000035344 72.091 -12.853 51)'><stop stop-color='rgba(211,55,83,1)' offset='0'/><stop stop-color='rgba(209,54,96,1)' offset='0.52835'/><stop stop-color='rgba(199,45,101,1)' offset='1'/></radialGradient></defs></svg>");
   --tracking-type-body-copy-12pt-regular: 0px;
   --tracking-type-body-copy-12pt-semibold: 0px;
   --tracking-type-body-copy-14pt-regular: 0px;

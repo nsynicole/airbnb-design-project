@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react";
+import { expect, within } from "@storybook/test";
 import { BedroomCard } from "./BedroomCard";
 
 const meta = {
@@ -8,7 +9,7 @@ const meta = {
   parameters: { layout: "padded" },
   decorators: [(Story) => <div style={{ padding: "calc(var(--spacing) * 4)", maxWidth: 300 }}><Story /></div>],
   args: {
-    image: "#c8c8c8",
+    image: "/images/bedroom-1.png",
     name: "Bedroom 1",
     bedType: "1 queen bed",
   },
@@ -16,8 +17,17 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Default: Story = {};
+export const Default: Story = {
+  play: async ({ canvasElement }) => {
+    const card = within(canvasElement).getByTestId("ds-bedroomcard");
+    await expect(card).toBeVisible();
+  },
+};
 
 export const Bedroom2: Story = {
-  args: { name: "Bedroom 2", bedType: "1 double bed" },
+  args: { image: "/images/bedroom-2.png", name: "Bedroom 2", bedType: "1 queen bed" },
+  play: async ({ canvasElement }) => {
+    const card = within(canvasElement).getByTestId("ds-bedroomcard");
+    await expect(card).toBeVisible();
+  },
 };

@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react";
+import { expect, fn, within } from "@storybook/test";
 import { Footer } from "./Footer";
 
 const meta = {
@@ -8,48 +9,29 @@ const meta = {
   parameters: { layout: "fullscreen" },
   args: {
     linkGroups: [
-      {
-        title: "Support",
-        links: [
-          { label: "Help Center", href: "#" },
-          { label: "Get help with a safety issue", href: "#" },
-          { label: "AirCover", href: "#" },
-          { label: "Travel insurance", href: "#" },
-          { label: "Anti-discrimination", href: "#" },
-          { label: "Disability support", href: "#" },
-          { label: "Cancellation options", href: "#" },
-          { label: "Report neighborhood concern", href: "#" },
-        ],
-      },
-      {
-        title: "Hosting",
-        links: [
-          { label: "Airbnb your home", href: "#" },
-          { label: "AirCover for Hosts", href: "#" },
-          { label: "Hosting resources", href: "#" },
-          { label: "Community Center", href: "#" },
-          { label: "Hosting responsibly", href: "#" },
-        ],
-      },
-      {
-        title: "Airbnb",
-        links: [
-          { label: "2026 Summer Release", href: "#" },
-          { label: "Newsroom", href: "#" },
-          { label: "Careers", href: "#" },
-          { label: "Investors", href: "#" },
-          { label: "Gift cards", href: "#" },
-        ],
-      },
+      { title: "Support", links: [{ label: "Help Center", href: "#" }, { label: "AirCover", href: "#" }] },
+      { title: "Hosting", links: [{ label: "Airbnb your home", href: "#" }] },
+      { title: "Airbnb", links: [{ label: "Careers", href: "#" }] },
     ],
-    socialIcons: [
-      { name: "redirect", href: "#", label: "Facebook" },
-      { name: "redirect", href: "#", label: "Twitter" },
-      { name: "redirect", href: "#", label: "Instagram" },
-    ],
+    onLanguageChange: fn(),
+    onCurrencyChange: fn(),
   },
 } satisfies Meta<typeof Footer>;
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Default: Story = {};
+export const Default: Story = {
+  play: async ({ canvasElement, args }) => {
+    const el = within(canvasElement).getByTestId("ds-footer");
+    await expect(el).toBeVisible();
+    const buttons = within(canvasElement).getAllByRole("button");
+    if (args.onLanguageChange && buttons[0]) {
+      buttons[0].click();
+      await expect(args.onLanguageChange).toHaveBeenCalled();
+    }
+    if (args.onCurrencyChange && buttons[1]) {
+      buttons[1].click();
+      await expect(args.onCurrencyChange).toHaveBeenCalled();
+    }
+  },
+};

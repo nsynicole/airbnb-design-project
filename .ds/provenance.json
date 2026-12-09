@@ -1,7 +1,7 @@
 {
   "level": "L2a",
-  "sourceHash": "efbafbb1f8d43538",
-  "generatedAt": "2026-12-07T08:39:50.047Z",
+  "sourceHash": "889ebdd05338aaf3",
+  "generatedAt": "2026-12-08T08:00:08.737Z",
   "ownership": {
     "tokenValue": "figma",
     "tokenName": "figma",
@@ -1066,6 +1066,11 @@
       "reason": "기존/가져온 비색상 layout 값"
     },
     "SPACING_UNIT:footer-padding-bottom-40": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "GRADIENT:booking-reservation-card-1": {
       "source": "declared",
       "confidence": 1,
       "reason": "기존/가져온 비색상 layout 값"

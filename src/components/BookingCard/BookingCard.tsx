@@ -1,102 +1,165 @@
 import { forwardRef } from "react";
 import type { HTMLAttributes } from "react";
-import { Card } from "../Card";
-import { Button } from "../Button";
 import { Link } from "../Link";
-import { Text } from "../Text";
+import { Icon } from "../Icon";
 import "./BookingCard.css";
 
 export interface BookingCardProps extends HTMLAttributes<HTMLDivElement> {
-  /** Price per night (e.g. "$100"). */
+  originalPrice?: string;
   pricePerNight: string;
-  /** Check-in date text (e.g. "1/15/2025"). */
+  rating?: number;
+  reviewCount?: number;
   checkIn: string;
-  /** Check-out date text (e.g. "1/20/2025"). */
   checkOut: string;
-  /** Guest count text (e.g. "2 guests"). */
   guests: string;
-  /** Total price before taxes (e.g. "$500"). */
+  nights?: number;
   subtotal: string;
-  /** Cleaning fee (e.g. "$50"). */
+  discount?: string;
   cleaningFee?: string;
-  /** Service fee (e.g. "$70"). */
   serviceFee?: string;
-  /** Total price (e.g. "$620"). */
   total: string;
-  /** Called when Reserve is clicked. */
   onReserve?: () => void;
-  /** Called when Report listing is clicked. */
   onReport?: () => void;
+  onCheckInChange?: (value: string) => void;
+  onCheckOutChange?: (value: string) => void;
+  onGuestsChange?: (value: number) => void;
 }
 
-/**
- * A booking/reservation card shown on the Listing Detail page.
- */
 export const BookingCard = forwardRef<HTMLDivElement, BookingCardProps>(function BookingCard(
-  { pricePerNight, checkIn, checkOut, guests, subtotal, cleaningFee, serviceFee, total, onReserve, onReport, className, ...rest },
+  {
+    originalPrice,
+    pricePerNight,
+    rating,
+    reviewCount,
+    checkIn,
+    checkOut,
+    guests,
+    nights = 5,
+    subtotal,
+    discount,
+    cleaningFee,
+    serviceFee,
+    total,
+    onReserve,
+    onReport,
+    onCheckInChange,
+    onCheckOutChange,
+    onGuestsChange,
+    className,
+    ...rest
+  },
   ref,
 ) {
   const classes = ["ds-bookingcard", className].filter(Boolean).join(" ");
+  const guestCount = parseInt(guests) || 1;
+
+  const incrementGuests = () => onGuestsChange?.(Math.min(guestCount + 1, 16));
+  const decrementGuests = () => onGuestsChange?.(Math.max(guestCount - 1, 1));
 
   return (
-    <Card ref={ref} className={classes} data-testid="ds-bookingcard" {...rest}>
+    <div ref={ref} className={classes} data-testid="ds-bookingcard" {...rest}>
+      {/* Price Header */}
       <div className="ds-bookingcard__price-header">
-        <Text as="span" variant="title">
-          <strong>{pricePerNight}</strong>
-        </Text>
-        <Text as="span" variant="body" tone="secondary">night</Text>
-      </div>
-
-      <div className="ds-bookingcard__dates">
-        <div className="ds-bookingcard__date">
-          <Text as="span" variant="body" tone="secondary">CHECK-IN</Text>
-          <Text as="span" variant="body">{checkIn}</Text>
-        </div>
-        <div className="ds-bookingcard__date">
-          <Text as="span" variant="body" tone="secondary">CHECKOUT</Text>
-          <Text as="span" variant="body">{checkOut}</Text>
-        </div>
-        <div className="ds-bookingcard__date">
-          <Text as="span" variant="body" tone="secondary">GUESTS</Text>
-          <Text as="span" variant="body">{guests}</Text>
+        {originalPrice && (
+          <div className="ds-bookingcard__original-price">
+            <span className="ds-bookingcard__price-value">{originalPrice}</span>
+            <div className="ds-bookingcard__strikethrough" />
+          </div>
+        )}
+        <div className="ds-bookingcard__current-price">
+          <span className="ds-bookingcard__price-value ds-bookingcard__price-value--current">{pricePerNight}</span>
+          <span className="ds-bookingcard__price-night"> night</span>
         </div>
       </div>
 
-      <Button variant="primary" fullWidth onClick={onReserve}>Reserve</Button>
+      {/* Rating and Reviews */}
+      {rating && reviewCount && (
+        <div className="ds-bookingcard__rating">
+          <div className="ds-bookingcard__stars">
+            <Icon name="star-filled" size="sm" />
+            <span>{rating.toFixed(2)}</span>
+          </div>
+          <span className="ds-bookingcard__rating-dot" />
+          <span className="ds-bookingcard__reviews">{reviewCount} reviews</span>
+        </div>
+      )}
 
-      <p className="ds-bookingcard__login">
-        <Text as="span" variant="body" tone="secondary">You won't be charged yet</Text>
-      </p>
+      {/* Date and Guest Selection */}
+      <div className="ds-bookingcard__dates-container">
+        <div className="ds-bookingcard__dates-row">
+          <div className="ds-bookingcard__date-field">
+            <span className="ds-bookingcard__date-label">CHECK-IN</span>
+            <input
+              type="date"
+              value={checkIn}
+              onChange={(e) => onCheckInChange?.(e.target.value)}
+              className="ds-bookingcard__date-input"
+            />
+          </div>
+          <div className="ds-bookingcard__date-field">
+            <span className="ds-bookingcard__date-label">CHECKOUT</span>
+            <input
+              type="date"
+              value={checkOut}
+              onChange={(e) => onCheckOutChange?.(e.target.value)}
+              className="ds-bookingcard__date-input"
+            />
+          </div>
+        </div>
+        <div className="ds-bookingcard__guests-field">
+          <span className="ds-bookingcard__date-label">GUESTS</span>
+          <div className="ds-bookingcard__guests-selector">
+            <button onClick={decrementGuests} className="ds-bookingcard__guest-btn">-</button>
+            <span className="ds-bookingcard__guest-count">{guests}</span>
+            <button onClick={incrementGuests} className="ds-bookingcard__guest-btn">+</button>
+          </div>
+        </div>
+      </div>
+
+      {/* Reserve Button */}
+      <button className="ds-bookingcard__reserve-btn" onClick={onReserve}>
+        Reserve
+      </button>
+
+      {/* Payment Information */}
+      <p className="ds-bookingcard__login">You won't be charged yet</p>
 
       <div className="ds-bookingcard__breakdown">
         <div className="ds-bookingcard__breakdown-row">
-          <span className="ds-bookingcard__breakdown-label"><Text as="span" variant="body">{pricePerNight} × 5 nights</Text></span>
-          <Text as="span" variant="body">{subtotal}</Text>
+          <span className="ds-bookingcard__breakdown-label">${subtotal} × {nights} nights</span>
+          <span>${subtotal}</span>
         </div>
+        {discount && (
+          <div className="ds-bookingcard__breakdown-row">
+            <span className="ds-bookingcard__breakdown-label">Long stay discount</span>
+            <span className="ds-bookingcard__discount">{discount}</span>
+          </div>
+        )}
         {cleaningFee && (
           <div className="ds-bookingcard__breakdown-row">
-            <span className="ds-bookingcard__breakdown-label"><Text as="span" variant="body">Cleaning fee</Text></span>
-            <Text as="span" variant="body">{cleaningFee}</Text>
+            <span className="ds-bookingcard__breakdown-label">Cleaning fee</span>
+            <span>{cleaningFee}</span>
           </div>
         )}
         {serviceFee && (
           <div className="ds-bookingcard__breakdown-row">
-            <span className="ds-bookingcard__breakdown-label"><Text as="span" variant="body">Service fee</Text></span>
-            <Text as="span" variant="body">{serviceFee}</Text>
+            <span className="ds-bookingcard__breakdown-label">Service fee</span>
+            <span>{serviceFee}</span>
           </div>
         )}
       </div>
 
       <div className="ds-bookingcard__total">
-        <Text as="span" variant="body"><strong>Total before taxes</strong></Text>
-        <Text as="span" variant="body"><strong>{total}</strong></Text>
+        <span><strong>Total before taxes</strong></span>
+        <span><strong>{total}</strong></span>
       </div>
 
+      {/* Report Listing */}
       <div className="ds-bookingcard__report">
         <Link variant="inline" size="sm" href="#" onClick={(e) => { e.preventDefault(); onReport?.(); }}>
           Report listing
         </Link>
       </div>
-    </Card>
+    </div>
   );
 });

@@ -1,0 +1,8 @@
+
+/* Fix Search Bar placeholder color to match other fields */
+.ds-search-input::placeholder {
+  color: #717171;
+  opacity: 1;
+  font-size: 14px;
+  font-family: var(--font-sans);
+}

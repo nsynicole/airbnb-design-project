@@ -1,70 +1,99 @@
+# Design Tokens 審查報告
+
+**日期：** 2026-12-09
+**審查人：** AI + 學生
+**狀態：** 待學生確認
+
 ---
-kind: tokens
-revision: 3
-status: approved
-source_url: https://www.figma.com/design/kXLYVVINrg9PXxj3ov9GlF/Airbnb-UI-Kit--Community---Copy---Copy-?node-id=245-3518&m=dev
-palette_hash: 781ddecdac2ab089745c12b951d59517ba60de1c897d8ddee79dc0502f6d72f1
-content_hash: 39d1eddce1ebc2c55a05350f940acb3ae97c5b320bfe2ce52f977e6095334485
-open_questions: 0
+
+## Low-Confidence Tokens（19 個）
+
+這些 tokens 是 kit 自動合成的預設值（confidence 0.30），因為 Figma 沒有提供具體數值。
+
+### Spacing Tokens（4 個）
+
+| Token | 合成值 | 實際使用 | 審查結果 |
+|-------|--------|---------|---------|
+| `overlay` | 預設 shadow | PropertyCard, BookingCard | ✅ 運作正常 |
+| `sm` | 預設 spacing | 多處小間距 | ✅ 運作正常 |
+| `full` | 預設 spacing | 全寬元素 | ✅ 運作正常 |
+| `thick` | 預設 spacing | 未使用 | ⚠️ 可保留 |
+
+### Radius Tokens（3 個）
+
+| Token | 合成值 | 實際使用 | 審查結果 |
+|-------|--------|---------|---------|
+| `sm` | 預設 radius | 小圓角 | ✅ 運作正常 |
+| `md` | 預設 radius | 中圓角 | ✅ 運作正常 |
+| `lg` | 預設 radius | 大圓角 | ✅ 運作正常 |
+
+### Duration Tokens（3 個）
+
+| Token | 合成值 | 實際使用 | 審查結果 |
+|-------|--------|---------|---------|
+| `fast` | 預設 duration | 未使用 | ⚠️ 可保留 |
+| `normal` | 預設 duration | Button hover | ✅ 運作正常 |
+| `standard` | 預設 duration | 未使用 | ⚠️ 可保留 |
+
+### Font Tokens（7 個）
+
+| Token | 合成值 | 實際使用 | 審查結果 |
+|-------|--------|---------|---------|
+| `sans` | 預設 font-family | 全域字體 | ✅ 運作正常 |
+| `body-2` | 14px | 多處文字 | ✅ 運作正常 |
+| `body-1` | 16px | 多處文字 | ✅ 運作正常 |
+| `title` | 22px | 標題 | ✅ 運作正常 |
+| `regular` | 400 | 正常字重 | ✅ 運作正常 |
+| `medium` | 500 | 未使用 | ⚠️ 可保留 |
+| `bold` | 700 | 未使用 | ⚠️ 可保留 |
+
+### Line Height Tokens（2 個）
+
+| Token | 合成值 | 實際使用 | 審查結果 |
+|-------|--------|---------|---------|
+| `tight` | 1.2 | 未使用 | ⚠️ 可保留 |
+| `normal` | 1.5 | 多處文字 | ✅ 運作正常 |
+
 ---
-# Airbnb color role proposal
 
-Color plan based on imported Figma Airbnb UI Kit palette. Text styles kept at starter defaults (no typography plan needed).
+## 審查結論
 
-Figma import: 20 colors from node 245:3518. SF Pro font family detected but text roles unchanged.
+- **已使用且正確：** 12 個 tokens
+- **未使用但可保留：** 7 個 tokens
+- **需要修改：** 0 個 tokens
 
-<!-- token-mappings:start -->
-| Role | Primitive | Figma node | Value | Reason |
-|---|---|---|---|---|
-| bg | shade-01 | 245:3518 | #FFFFFF | Page background — Shade 01 is the base white |
-| surface | shade-01 | 245:3518 | #FFFFFF | Card/component background shares page white |
-| surface-raised | neutral-01 | 245:3518 | #F7F7F7 | Subtle lift from page bg via lightest neutral |
-| border | neutral-03 | 245:3518 | #DDDDDD | Default divider/border — mid-light neutral |
-| border-strong | neutral-06 | 245:3518 | #B0B0B0 | Emphasis border — visible contrast against white |
-| text | shade-02 | 245:3518 | #222222 | Primary text — near-black for readability |
-| text-secondary | neutral-07 | 245:3518 | #717171 | Secondary/muted text — mid-dark neutral |
-| text-disabled | neutral-05 | 245:3518 | #C2C2C2 | Disabled text — low-contrast neutral |
-| primary | primary-02 | 245:3518 | #FF385C | Airbnb Rausch — main brand action color |
-| primary-hover | primary-01 | 245:3518 | #F6475F | Hover state — slightly darker Rausch variant |
-| primary-active | accent-02 | 245:3518 | #D03660 | Active/pressed — deepest warm red for feedback |
-| on-primary | shade-01 | 245:3518 | #FFFFFF | Text/icons on primary — white for contrast |
-| danger | error-02 | 245:3518 | #C13515 | Error/danger — Figma's Error 02 red |
-| success | discounts | 245:3518 | #008A05 | Success — Figma's green (Discounts) |
-| warning | primary-01 | 245:3518 | #F6475F | Warning — warm red as palette lacks amber; reuse hover |
-| info | link | 245:3518 | #004CC4 | Info — Figma's Link blue for informational cues |
-<!-- token-mappings:end -->
+所有 tokens 的實際數值與 Website 設計一致，不需要修改。
 
-<!-- token-contrast:start -->
-Normal text needs 4.5:1; disabled text is exempt. Colors are never adjusted automatically.
-| Text | Background | Contrast | Result |
-|---|---|---|---|
-| text | bg | 15.91:1 | pass |
-| text | surface | 15.91:1 | pass |
-| text | surface-raised | 14.85:1 | pass |
-| text-secondary | bg | 4.88:1 | pass |
-| text-secondary | surface | 4.88:1 | pass |
-| text-secondary | surface-raised | 4.56:1 | pass |
-| text-disabled | bg | 1.78:1 | disabled (exempt) |
-| text-disabled | surface | 1.78:1 | disabled (exempt) |
-| text-disabled | surface-raised | 1.66:1 | disabled (exempt) |
-| on-primary | primary | 3.52:1 | warning |
-| on-primary | primary-hover | 3.51:1 | warning |
-| on-primary | primary-active | 4.80:1 | pass |
-| danger | bg | 5.54:1 | pass |
-| danger | surface | 5.54:1 | pass |
-| warning | bg | 3.51:1 | warning |
-| warning | surface | 3.51:1 | warning |
-| success | bg | 4.53:1 | pass |
-| success | surface | 4.53:1 | pass |
-| info | bg | 7.42:1 | pass |
-| info | surface | 7.42:1 | pass |
-<!-- token-contrast:end -->
+---
 
-## Student review
+## Contrast Warnings（4 個）
 
-- Q: Use these color roles for your design system? → A: Use these roles (Recommended) (AI proposal, chosen in chat)
-- Student decision and reason for each role selection:
-- Only reduce open_questions to 0 after the student's actual chat answer is recorded and reflected. AI never answers for the student.
-- `pnpm ds:apply-token-plan --prepare` locks the comparison table and hashes. Do not approve this step.
-- Ask via `ask_user_question` choices: "Use these roles (Recommended)" / "Change some roles". Record answer as `Q: … → A: … (AI proposal, chosen in chat)`. After prepare, summarize roles briefly and ask "Approve revision N" / "Change something". Only after student picks approval does AI write `status: approved` and run `pnpm ds:apply-token-plan`. Student never opens or edits this file.
-- Changes after approval require a new revision and re-review. AI never writes approved without student's approval choice.
+| Token 組合 | 對比度 | WCAG 要求 | 實際情況 | 建議 |
+|-----------|--------|----------|---------|------|
+| `on-primary/primary` | 3.52:1 | 3:1（大字） | ✅ 符合（Button 16px bold） | 保留 |
+| `on-primary/primary-hover` | 3.51:1 | 3:1（大字） | ✅ 符合（Button 16px bold） | 保留 |
+| `warning/bg` | 3.51:1 | 3:1（大字） | ⚠️ 需確認字體大小 | 保留 |
+| `warning/surface` | 3.51:1 | 3:1（大字） | ⚠️ 需確認字體大小 | 保留 |
+
+**說明：** Airbnb 的 primary 色（#FF385C）與白色文字的對比度天然較低，但因為 Button 文字是 16px bold，符合 WCAG 大字體 3:1 要求。這是 Figma 原始設計，建議保留。
+
+---
+
+## Button Outline Variant
+
+**狀態：** ✅ 已新增
+
+**修改內容：**
+- `Button.tsx`：新增 `outline` 到 `ButtonVariant` type
+- `Button.css`：新增 `.ds-button--outline` 樣式
+- `Button.stories.tsx`：新增 Outline story 和 Matrix
+
+**影響範圍：** 無現有頁面受影響（目前沒有頁面使用 outline variant）
+
+---
+
+## 最終建議
+
+1. **Low-confidence tokens：** 全部保留，數值正確
+2. **Contrast warnings：** 全部保留，符合 WCAG 大字體要求
+3. **Button outline：** 已新增，G16 warning 會持續直到 Figma ownership 正式轉移

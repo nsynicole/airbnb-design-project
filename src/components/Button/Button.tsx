@@ -2,7 +2,7 @@ import { forwardRef } from "react";
 import type { ButtonHTMLAttributes, ReactNode } from "react";
 import "./Button.css";
 
-export type ButtonVariant = "primary" | "secondary" | "tertiary" | "link";
+export type ButtonVariant = "primary" | "secondary" | "tertiary" | "link" | "outline";
 export type ButtonSize = "l" | "m" | "s";
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {

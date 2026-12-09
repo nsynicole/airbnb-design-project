@@ -5,7 +5,8 @@ import ListingDetailPage from "../my-website/pages/ListingDetailPage";
 function getRoute(): string {
   if (typeof window === "undefined") return "/";
   const hash = window.location.hash.replace("#", "") || "/";
-  return hash;
+  const route = hash.split("?")[0];
+  return route || "/";
 }
 
 export default function App() {

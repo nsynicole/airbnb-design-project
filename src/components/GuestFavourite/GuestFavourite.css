@@ -1,0 +1,123 @@
+.ds-guestfavourite {
+  width: 100%;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 24px 32px;
+  font-family: var(--font-sans);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 32px;
+}
+
+/* Badge */
+.ds-guestfavourite__badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.ds-guestfavourite__laurel {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.ds-guestfavourite__badge-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.2;
+}
+
+.ds-guestfavourite__badge-text span {
+  font-size: 16px;
+  font-weight: 590;
+  color: var(--color-text);
+}
+
+/* Description */
+.ds-guestfavourite__description {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: 1.4;
+  flex: 1;
+  min-width: 0;
+}
+
+/* Rating */
+.ds-guestfavourite__rating {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.ds-guestfavourite__rating-value {
+  font-size: 22px;
+  font-weight: 590;
+  color: var(--color-text);
+}
+
+.ds-guestfavourite__stars {
+  display: flex;
+  gap: 2px;
+}
+
+/* Vertical Divider */
+.ds-guestfavourite__vdivider {
+  width: 1px;
+  height: 48px;
+  background: var(--color-border);
+  flex-shrink: 0;
+}
+
+/* Reviews */
+.ds-guestfavourite__reviews {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.ds-guestfavourite__review-count {
+  font-size: 22px;
+  font-weight: 590;
+  color: var(--color-text);
+}
+
+.ds-guestfavourite__review-label {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .ds-guestfavourite {
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 24px;
+  }
+  .ds-guestfavourite__description {
+    flex-basis: 100%;
+    order: 5;
+  }
+}
+
+@media (max-width: 640px) {
+  .ds-guestfavourite {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px;
+  }
+  .ds-guestfavourite__vdivider {
+    width: 100%;
+    height: 1px;
+  }
+}

@@ -20,7 +20,8 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Default: Story = {
+export const Home: Story = {
+  args: { variant: "home" },
   play: async ({ canvasElement, args }) => {
     const buttons = within(canvasElement).getAllByRole("button");
     if (args.onStayTabChange && buttons.length > 0) {
@@ -30,6 +31,10 @@ export const Default: Story = {
   },
 };
 
+export const Listing: Story = {
+  args: { variant: "listing" },
+};
+
 export const WithoutTabs: Story = {
-  args: { stayTabs: undefined },
+  args: { variant: "home", stayTabs: undefined },
 };

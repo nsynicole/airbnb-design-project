@@ -3,6 +3,8 @@ import { Navigation } from "@/components/Navigation";
 import { PropertyCard } from "@/components/PropertyCard";
 import { Footer } from "@/components/Footer";
 import { Icon } from "@/components/Icon";
+import { SearchBar } from "@/components/SearchBar";
+import { CategoryItems } from "@/components/CategoryItems";
 
 const stayTabs = [
   { id: "hotels", label: "Hotels", content: null },
@@ -15,7 +17,7 @@ const categoryItems = [
   { id: "all", label: "All", icon: "flame" as const },
   { id: "homes", label: "Homes", icon: "home" as const },
   { id: "hotels", label: "Hotels", icon: "hotel" as const },
-  { id: "experiences", label: "Expreience", icon: "experience" as const },
+  { id: "experiences", label: "Experience", icon: "experience" as const },
   { id: "services", label: "Services", icon: "service" as const },
 ];
 
@@ -69,6 +71,9 @@ export default function HomePage() {
   const [activeCategory, setActiveCategory] = useState("all");
   const [activeInspTab, setActiveInspTab] = useState("Popular");
   const [searchQuery, setSearchQuery] = useState("");
+  const [checkIn, setCheckIn] = useState("");
+  const [checkOut, setCheckOut] = useState("");
+  const [guests, setGuests] = useState(1);
   const [favorited, setFavorited] = useState<Record<string, boolean>>({});
   const [removed, setRemoved] = useState<Set<string>>(new Set());
 
@@ -86,6 +91,24 @@ export default function HomePage() {
   const toggleFavorite = (id: string) => setFavorited((prev) => ({ ...prev, [id]: !prev[id] }));
   const removeCard = (id: string) => setRemoved((prev) => new Set(prev).add(id));
 
+  const handleCardClick = (card: typeof allCards[0]) => {
+    const params = new URLSearchParams({
+      id: card.id,
+      location: card.location,
+      image: card.image,
+      rating: card.rating.toString(),
+      price: card.price,
+      detail: card.detail,
+      checkIn: checkIn || "2023-02-06",
+      checkOut: checkOut || "2023-02-11",
+      guests: guests.toString(),
+    });
+    window.location.hash = "#/listing?" + params.toString();
+  };
+
+  const incrementGuests = () => setGuests((g) => Math.min(g + 1, 16));
+  const decrementGuests = () => setGuests((g) => Math.max(g - 1, 1));
+
   return (
     <div style={{ width: 1440, margin: "0 auto", fontFamily: "var(--font-sans)", position: "relative" }}>
       <Navigation stayTabs={stayTabs} onStayTabChange={setActiveStayTab} />
@@ -102,11 +125,11 @@ export default function HomePage() {
               <input type="text" placeholder="Search destinations" value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} style={{ border: "none", outline: "none", fontSize: 14, color: "#717171", background: "transparent", padding: 0, width: "100%", fontFamily: "inherit" }} />
             </div>
             <div style={{ width: 1, height: 25, background: "#d3d3d3" }} />
-            <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: 4, padding: "14px 24px" }}><span style={{ fontSize: 12, fontWeight: 590, color: "#222" }}>Check-in</span><span style={{ fontSize: 14, color: "#717171" }}>Add dates</span></div>
+            <div lang="en" style={{ flex: 1, display: "flex", flexDirection: "column", gap: 4, padding: "14px 24px" }}><span style={{ fontSize: 12, fontWeight: 590, color: "#222" }}>Check-in</span><input type="date" value={checkIn} onChange={(e) => setCheckIn(e.target.value)} lang="en" style={{ border: "none", outline: "none", fontSize: 14, color: checkIn ? "#222" : "#717171", background: "transparent", padding: 0, width: "100%", fontFamily: "inherit", cursor: "pointer" }} /></div>
             <div style={{ width: 1, height: 25, background: "#d3d3d3" }} />
-            <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: 4, padding: "14px 24px" }}><span style={{ fontSize: 12, fontWeight: 590, color: "#222" }}>Check-out</span><span style={{ fontSize: 14, color: "#717171" }}>Add dates</span></div>
+            <div lang="en" style={{ flex: 1, display: "flex", flexDirection: "column", gap: 4, padding: "14px 24px" }}><span style={{ fontSize: 12, fontWeight: 590, color: "#222" }}>Check-out</span><input type="date" value={checkOut} onChange={(e) => setCheckOut(e.target.value)} lang="en" style={{ border: "none", outline: "none", fontSize: 14, color: checkOut ? "#222" : "#717171", background: "transparent", padding: 0, width: "100%", fontFamily: "inherit", cursor: "pointer" }} /></div>
             <div style={{ width: 1, height: 25, background: "#d3d3d3" }} />
-            <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: 4, padding: "14px 24px" }}><span style={{ fontSize: 12, fontWeight: 590, color: "#222" }}>Who</span><span style={{ fontSize: 14, color: "#717171" }}>Add guests</span></div>
+            <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: 4, padding: "14px 24px" }}><span style={{ fontSize: 12, fontWeight: 590, color: "#222" }}>Who</span><div style={{ display: "flex", alignItems: "center", gap: 8 }}><button onClick={decrementGuests} style={{ background: "none", border: "1px solid #ddd", borderRadius: 4, width: 24, height: 24, cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 16 }}>-</button><span style={{ fontSize: 14, color: "#717171", minWidth: 20, textAlign: "center" }}>{guests} guest{guests !== 1 ? "s" : ""}</span><button onClick={incrementGuests} style={{ background: "none", border: "1px solid #ddd", borderRadius: 4, width: 24, height: 24, cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 16 }}>+</button></div></div>
             <button style={{ width: 48, height: 48, background: "#FF385C", borderRadius: "50%", border: "none", display: "flex", alignItems: "center", justifyContent: "center", marginLeft: 8, cursor: "pointer", flexShrink: 0 }}><Icon name="search" size="md" /></button>
           </div>
         </div>
@@ -142,8 +165,8 @@ export default function HomePage() {
               ) : (
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 302px)", gap: 24 }}>
                   {(cards || []).map((card) => (
-                    <div key={card.id} style={{ position: "relative" }}>
-                      <PropertyCard image={card.image} location={card.location} detail={card.detail} rating={card.rating} price={card.price} favorited={favorited[card.id]} onFavorite={() => toggleFavorite(card.id)} onRemove={() => removeCard(card.id)} />
+                    <div key={card.id} style={{ position: "relative", cursor: "pointer" }} onClick={() => handleCardClick(card)}>
+                      <PropertyCard image={card.image} location={card.location} detail={card.detail} rating={card.rating} price={card.price} favorited={favorited[card.id]} onFavorite={(e?: React.MouseEvent) => { e?.stopPropagation(); toggleFavorite(card.id); }} onRemove={(e?: React.MouseEvent) => { e?.stopPropagation(); removeCard(card.id); }} />
                     </div>
                   ))}
                 </div>

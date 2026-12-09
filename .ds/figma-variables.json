@@ -2,11 +2,12 @@
   "$comment": "scripts/figma-tokens.mjs 가 Figma MCP 로 가져온 변수. 손으로 고치지 말고 다시 가져온다. 우리 쪽 정의는 .ds/source.json.",
   "schema_version": "1.0",
   "file_key": "HjQgKobgYrBGsDcBfXBaEZ",
-  "imported_at": "2026-12-07T08:39:49.904Z",
+  "imported_at": "2026-12-08T08:00:08.652Z",
   "nodes": [
     "245:3518",
     "389:2751",
-    "3302:1319"
+    "3302:1319",
+    "3302:1796"
   ],
   "collections": [
     {
@@ -1115,6 +1116,14 @@
           "type": "FLOAT",
           "value": 40,
           "figmaName": "spacing/footer/padding-bottom-40"
+        },
+        {
+          "id": "figma-gradient-booking-reservation-card-1",
+          "name": "booking-reservation-card-1",
+          "type": "STRING",
+          "category": "GRADIENT",
+          "value": "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 325 51' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(33.785 -5.5463e-7 0.0000035344 72.091 -12.853 51)'><stop stop-color='rgba(211,55,83,1)' offset='0'/><stop stop-color='rgba(209,54,96,1)' offset='0.52835'/><stop stop-color='rgba(199,45,101,1)' offset='1'/></radialGradient></defs></svg>\")",
+          "figmaName": "Gradient fill of Booking / Reservation Card"
         }
       ]
     }
@@ -1586,7 +1595,18 @@
     ],
     "review": []
   },
-  "gradients": [],
+  "gradients": [
+    {
+      "name": "booking-reservation-card-1",
+      "part": "booking-reservation-card",
+      "partName": "Booking / Reservation Card",
+      "node": "3302:1796",
+      "value": "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 325 51' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(33.785 -5.5463e-7 0.0000035344 72.091 -12.853 51)'><stop stop-color='rgba(211,55,83,1)' offset='0'/><stop stop-color='rgba(209,54,96,1)' offset='0.52835'/><stop stop-color='rgba(199,45,101,1)' offset='1'/></radialGradient></defs></svg>\")",
+      "uses": [
+        "Booking / Reservation Card (3302:1796) · gradient"
+      ]
+    }
+  ],
   "raw": {
     "Shade 01": "#FFFFFF",
     "Neutral 03": "#DDDDDD",

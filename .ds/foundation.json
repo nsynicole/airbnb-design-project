@@ -13,11 +13,11 @@
   ],
   "counts": {
     "primitive": 43,
-    "layout": 211,
+    "layout": 212,
     "semantic": 16
   },
   "bySource": {
-    "declared": 235,
+    "declared": 236,
     "synthesized": 19,
     "human": 16
   },
@@ -415,7 +415,7 @@
   "missingRoles": [],
   "figma": {
     "fileKey": "HjQgKobgYrBGsDcBfXBaEZ",
-    "importedAt": "2026-12-07T08:39:49.904Z",
+    "importedAt": "2026-12-08T08:00:08.652Z",
     "variables": [
       {
         "figma": "Shade 01",
@@ -3272,6 +3272,21 @@
       "name": "footer-padding-bottom-40",
       "cssVar": "--spacing-footer-padding-bottom-40",
       "value": "40px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "GRADIENT",
+      "name": "booking-reservation-card-1",
+      "cssVar": "--gradient-booking-reservation-card-1",
+      "value": "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 325 51' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(33.785 -5.5463e-7 0.0000035344 72.091 -12.853 51)'><stop stop-color='rgba(211,55,83,1)' offset='0'/><stop stop-color='rgba(209,54,96,1)' offset='0.52835'/><stop stop-color='rgba(199,45,101,1)' offset='1'/></radialGradient></defs></svg>\")",
       "hex": null,
       "ref": null,
       "source": "declared",
